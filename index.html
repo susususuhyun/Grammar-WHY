@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>얼룩말영어학원 수현T | ZEBRA GRAMMAR WHY-LAB 4종 통합팩</title>
+<style>
+  :root {
+    --navy: #1e3a5f;
+    --navy-dark: #132640;
+    --ice: #f3f6fa;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --border: #d9e2ec;
+    --text: #102a43;
+    --text-sub: #486581;
+    --text-muted: #627d98;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --violet: #7c3aed;
+    --violet-soft: #f5f3ff;
+    --emerald: #059669;
+    --emerald-soft: #ecfdf5;
+    --amber: #d97706;
+    --amber-soft: #fffbeb;
+    --rose: #e11d48;
+    --rose-soft: #fff1f2;
+    --teal: #0f766e;
+    --teal-soft: #f0fdfa;
+    --shadow-sm: 0 2px 10px rgba(16, 42, 67, 0.06);
+    --shadow-md: 0 10px 28px rgba(16, 42, 67, 0.11);
+    --radius: 16px;
+  }
+  [data-theme="dark"] {
+    --navy: #3b82f6;
+    --navy-dark: #091322;
+    --ice: #0b1320;
+    --surface: #131f33;
+    --surface-2: #1b2b45;
+    --border: #273c5c;
+    --text: #f0f4f8;
+    --text-sub: #bcccdc;
+    --text-muted: #829ab1;
+    --accent: #60a5fa;
+    --accent-soft: rgba(96,165,250,0.16);
+    --violet: #a78bfa;
+    --violet-soft: rgba(167,139,250,0.16);
+    --emerald: #34d399;
+    --emerald-soft: rgba(52,211,153,0.15);
+    --amber: #fbbf24;
+    --amber-soft: rgba(251,191,36,0.15);
+    --rose: #fb7185;
+    --rose-soft: rgba(251,113,133,0.16);
+    --teal: #2dd4bf;
+    --teal-soft: rgba(45,212,191,0.14);
+    --shadow-sm: 0 2px 10px rgba(0,0,0,0.35);
+    --shadow-md: 0 10px 28px rgba(0,0,0,0.5);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    background: var(--ice);
+    color: var(--text);
+    line-height: 1.58;
+    min-height: 100vh;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .zebra-stripe {
+    height: 6px;
+    width: 100%;
+    background: repeating-linear-gradient(-45deg, #1e3a5f 0px, #1e3a5f 5px, #ffffff 5px, #ffffff 10px);
+    position: sticky;
+    top: 0;
+    z-index: 80;
+  }
+  [data-theme="dark"] .zebra-stripe {
+    background: repeating-linear-gradient(-45deg, #3b82f6 0px, #3b82f6 5px, #0b1320 5px, #0b1320 10px);
+  }
+
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 6px;
+    z-index: 70;
+    box-shadow: var(--shadow-sm);
+  }
+  .header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 12px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand { display: flex; align-items: center; gap: 11px; cursor: pointer; }
+  .brand-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #1e3a5f, #0f766e);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+    box-shadow: 0 4px 12px rgba(30,58,95,0.28);
+    flex-shrink: 0;
+  }
+  .brand h1 {
+    font-size: 1.08rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .brand p { font-size: 0.76rem; color: var(--text-muted); }
+  .pill {
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--teal-soft);
+    color: var(--teal);
+  }
+
+  .top-actions { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 7px 13px;
+    border-radius: 10px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+  }
+  .btn:hover:not(:disabled) { transform: translateY(-1px); border-color: var(--accent); color: var(--accent); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  .btn-primary:hover:not(:disabled) { background: #2c5282; color: #fff; border-color: #2c5282; }
+  [data-theme="dark"] .btn-primary { background: #2563eb; border-color: #2563eb; }
+  .btn-teal { background: var(--teal); color: #fff; border-color: var(--teal); }
+  .btn-teal:hover:not(:disabled) { opacity: 0.92; color: #fff; }
+  .btn-violet { background: var(--violet); color: #fff; border-color: var(--violet); }
+  .btn-violet:hover:not(:disabled) { opacity: 0.92; color: #fff; }
+  .btn-emerald { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+  .btn-emerald:hover:not(:disabled) { opacity: 0.92; color: #fff; }
+  .btn-rose { background: var(--rose); color: #fff; border-color: var(--rose); }
+  .btn-rose:hover:not(:disabled) { opacity: 0.92; color: #fff; }
+  .btn-danger { background: var(--rose-soft); color: var(--rose); border-color: rgba(225,29,72,0.35); }
+  .btn-danger:hover:not(:disabled) { background: var(--rose); color: #fff; }
+  .btn-sm { padding: 5px 10px; font-size: 0.76rem; border-radius: 8px; }
+
+  .game-nav { background: var(--surface-2); border-bottom: 1px solid var(--border); overflow-x: auto; }
+  .game-nav-inner { max-width: 1120px; margin: 0 auto; padding: 8px 16px; display: flex; gap: 8px; }
+  .nav-tab {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-sub);
+    padding: 7px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s;
+  }
+  .nav-tab:hover { border-color: var(--accent); color: var(--accent); }
+  .nav-tab.active { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  [data-theme="dark"] .nav-tab.active { background: #3b82f6; border-color: #3b82f6; }
+  .nav-count { font-size: 0.68rem; padding: 1px 6px; border-radius: 999px; background: rgba(128,128,128,0.16); }
+  .nav-tab.active .nav-count { background: rgba(255,255,255,0.25); color: #fff; }
+
+  main { max-width: 1120px; margin: 0 auto; padding: 20px 16px 64px; }
+
+  /* 대시보드 */
+  .hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; margin-bottom: 20px; }
+  .stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 16px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .stat-top { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; color: var(--text-muted); }
+  .stat-num { font-size: 1.4rem; font-weight: 900; letter-spacing: -0.02em; }
+  .bar-track { height: 8px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 999px; transition: width 0.35s ease; }
+
+  /* 4단계 허브 카드 */
+  .hub-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .hub-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.16s, box-shadow 0.16s, border-color 0.16s;
+  }
+  .hub-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--accent); }
+  .hub-bar { position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+  .hub-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .order-tag { font-size: 0.72rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; }
+  .hub-title-row { display: flex; align-items: center; gap: 11px; margin-top: 6px; }
+  .hub-icon { width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; font-size: 23px; flex-shrink: 0; }
+  .hub-title { font-size: 1.06rem; font-weight: 900; line-height: 1.25; }
+  .hub-sub { font-size: 0.76rem; color: var(--text-muted); margin-top: 2px; }
+  .hub-desc { font-size: 0.84rem; color: var(--text-sub); }
+  .tag-row { display: flex; flex-wrap: wrap; gap: 5px; }
+  .mini-tag { font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--border); color: var(--text-muted); }
+
+  /* 스테이지 컨테이너 */
+  .stage-shell {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .stage-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 14px;
+    margin-bottom: 16px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .stage-dots { display: flex; flex-wrap: wrap; gap: 6px; }
+  .case-dot {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text-sub);
+    font-size: 0.78rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+  }
+  .case-dot.active { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  [data-theme="dark"] .case-dot.active { background: #3b82f6; border-color: #3b82f6; }
+  .case-dot.done { background: var(--emerald-soft); color: var(--emerald); border-color: var(--emerald); }
+  .case-dot.done.active { background: var(--emerald); color: #fff; }
+  .case-dot.appeal { border-color: var(--rose); color: var(--rose); background: var(--rose-soft); }
+
+  .callout {
+    border-radius: 12px;
+    padding: 12px 15px;
+    font-size: 0.86rem;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+  }
+  .callout.emerald { background: var(--emerald-soft); border-color: rgba(5,150,105,0.35); }
+  .callout.violet { background: var(--violet-soft); border-color: rgba(124,58,237,0.35); }
+  .callout.amber { background: var(--amber-soft); border-color: rgba(217,119,6,0.35); }
+  .callout.rose { background: var(--rose-soft); border-color: rgba(225,29,72,0.35); }
+  .callout.accent { background: var(--accent-soft); border-color: rgba(37,99,235,0.35); }
+  .callout.teal { background: var(--teal-soft); border-color: rgba(15,118,110,0.35); }
+
+  .section-label {
+    font-size: 0.83rem;
+    font-weight: 900;
+    color: var(--text-sub);
+    margin: 15px 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+
+  /* STAGE 1: 인지 이미지 대립쌍 */
+  .lens-card {
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    padding: 15px;
+    background: var(--surface-2);
+    cursor: pointer;
+    transition: all 0.16s;
+  }
+  .lens-card.active-a { border-color: var(--accent); background: var(--accent-soft); }
+  .lens-card.active-b { border-color: var(--violet); background: var(--violet-soft); }
+  .visual-diagram {
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    text-align: center;
+    margin: 8px 0;
+  }
+  .eng-sent {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.02rem;
+    line-height: 1.65;
+    margin: 6px 0;
+  }
+  .eng-sent u { text-decoration-color: var(--rose); text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 700; }
+
+  /* 선택 카드 */
+  .choice-list { display: flex; flex-direction: column; gap: 9px; margin-bottom: 14px; }
+  .choice-card {
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    border-radius: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    transition: all 0.15s;
+    text-align: left;
+    color: var(--text);
+    font-size: 0.88rem;
+    line-height: 1.5;
+    width: 100%;
+  }
+  .choice-card:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+  .choice-card.selected { border-color: var(--violet); background: var(--violet-soft); box-shadow: 0 0 0 2px rgba(124,58,237,0.18); }
+  .choice-card.correct { border-color: var(--emerald); background: var(--emerald-soft); }
+  .choice-card.wrong { border-color: var(--rose); background: var(--rose-soft); }
+  .choice-card:disabled { cursor: default; }
+
+  /* STAGE 2: O/X 표본 비교 */
+  .specimen-box {
+    border-radius: 13px;
+    padding: 13px 15px;
+    border: 1.5px solid var(--border);
+  }
+  .specimen-box.good { background: var(--emerald-soft); border-color: rgba(5,150,105,0.4); }
+  .specimen-box.bad { background: var(--rose-soft); border-color: rgba(225,29,72,0.4); }
+  .specimen-item {
+    background: var(--surface);
+    border-radius: 9px;
+    padding: 8px 11px;
+    margin-top: 8px;
+    font-family: Georgia, serif;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    border: 1px solid var(--border);
+  }
+
+  /* STAGE 3: 법정 사건 문장 */
+  .court-box {
+    background: var(--surface-2);
+    border: 2px solid var(--navy);
+    border-radius: 14px;
+    padding: 18px;
+    font-family: Georgia, serif;
+    font-size: 1.08rem;
+    line-height: 1.8;
+    margin-bottom: 14px;
+  }
+  .court-slot {
+    display: inline-block;
+    padding: 1px 10px;
+    border-radius: 8px;
+    background: var(--violet-soft);
+    border: 1.5px dashed var(--violet);
+    color: var(--violet);
+    font-weight: 800;
+    margin: 0 3px;
+  }
+
+  /* STAGE 4: 3단 진화 덱 & 토큰 조립 */
+  .lv-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .lv-pill {
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text-muted);
+  }
+  .lv-pill.cur { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+  .lv-pill.pass { border-color: var(--emerald); background: var(--emerald-soft); color: var(--emerald); }
+
+  .token-zone {
+    min-height: 54px;
+    border: 2px dashed var(--accent);
+    border-radius: 12px;
+    padding: 10px;
+    background: var(--accent-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    align-items: center;
+    margin-bottom: 11px;
+  }
+  .token-pool {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .word-chip {
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    padding: 7px 13px;
+    border-radius: 10px;
+    font-family: Georgia, serif;
+    font-size: 0.94rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.14s;
+  }
+  .word-chip:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .word-chip.placed { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  [data-theme="dark"] .word-chip.placed { background: #3b82f6; border-color: #3b82f6; }
+
+  .text-input {
+    width: 100%;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    outline: none;
+  }
+  .text-input:focus { border-color: var(--accent); }
+
+  /* 모달 */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(10,22,40,0.62);
+    backdrop-filter: blur(3px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 120;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    width: 100%;
+    max-width: 620px;
+    max-height: 86vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+  }
+  .modal-head { padding: 15px 18px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+  .modal-body { padding: 16px 18px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; }
+  .modal-foot { padding: 12px 18px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+  .report-ta {
+    width: 100%;
+    min-height: 220px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 11px;
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: 0.8rem;
+    line-height: 1.6;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%) translateY(18px);
+    background: #102a43;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.25s;
+    z-index: 200;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 900px) {
+    .hero-stats { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .hub-grid, .two-col { grid-template-columns: 1fr; }
+    .stage-shell { padding: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="zebra-stripe"></div>
+
+<header>
+  <div class="header-inner">
+    <div class="brand" onclick="switchView('hub')">
+      <div class="brand-logo">⚖️</div>
+      <div>
+        <h1>ZEBRA GRAMMAR WHY-LAB <span class="pill">원리+암기 4종 통합팩</span></h1>
+        <p>얼룩말영어학원 수현T · 중등~고1 기초 인지 원리 ➔ 고1~2 수능 29번 실전 &amp; 3단 진화 암기 (44미션)</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="btn" onclick="switchView('hub')">🏠 통합 허브</button>
+      <button class="btn btn-primary" onclick="openReportModal()">📊 수현T 리포트</button>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()" title="라이트/다크 모드">🌙</button>
+    </div>
+  </div>
+  <nav class="game-nav" aria-label="문법 게임 이동 탭">
+    <div class="game-nav-inner" id="gameNavInner"></div>
+  </nav>
+</header>
+
+<main id="appRoot"></main>
+
+<footer>
+  얼룩말영어학원 수현T · ZEBRA GRAMMAR WHY-LAB (v1.0 · 4-in-1 · 44 Missions) · 모든 진도·항소심 오답·나만의 원리 노트는 브라우저 <code>localStorage</code>에 자동 저장됩니다.
+</footer>
+
+<!-- 수현T 제출용 리포트 모달 -->
+<div class="modal-backdrop" id="reportModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>📊 수현T 제출용 문법 원리·암기 리포트</h3>
+      <button class="btn btn-sm" onclick="closeReportModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div>
+        <label for="studentNameInput" style="font-size:0.78rem;font-weight:800;color:var(--text-sub);display:block;margin-bottom:5px;">학생 이름 / 반 (예: 이서연 / 중3-S반)</label>
+        <input id="studentNameInput" class="text-input" placeholder="이름과 반을 입력하세요" oninput="updateStudentName()" />
+      </div>
+      <textarea id="reportText" class="report-ta" readonly></textarea>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <span style="font-size:0.74rem;color:var(--text-muted);">모든 기록을 처음부터 다시 풀고 싶을 때만 초기화하세요.</span>
+        <button class="btn btn-sm btn-danger" id="resetBtn" onclick="safeReset()">🗑️ 진행도 초기화</button>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-emerald" onclick="copyReport()">📋 카톡·문자 제출용 복사</button>
+      <button class="btn btn-primary" onclick="closeReportModal()">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const STORAGE_KEY = 'zebra_grammar_why_pack_v1';
+const DATA = {"s1": [{"id": "s1_1", "title": "to-V (미래 화살표) vs V-ing (진행 필름)", "tag": "준동사 핵심 원리", "pairA": {"label": "to-V (미래 화살표 →)", "visual": "🎯 [지금] ━━━▶ [앞으로 할 행동]", "en": "I remembered <u>to lock</u> the door before leaving.", "ko": "나가기 전에 문을 <strong>잠가야 할 것</strong>(미래 할 일)을 기억해 냈다.", "core": "전치사 to의 원래 뜻('~를 향해') 그대로! 아직 일어나지 않은 앞으로의 목표·할 일을 가리킵니다."}, "pairB": {"label": "V-ing (진행·과거 필름 🎞️)", "visual": "🎞️ [이미 벌어진/진행 중인 생생한 장면]", "en": "I remembered <u>locking</u> the door before leaving.", "ko": "나가기 전에 문을 <strong>잠갔던 장면</strong>(이미 한 일)을 기억해 냈다.", "core": "-ing는 눈앞에서 실제로 굴러가는 생생한 필름 장면! 이미 했거나 지금 하고 있는 현실 경험입니다."}, "quizQ": "상황: 친구에게 '어제 공원에서 너를 만났던 걸 절대 못 잊을 거야'라고 말하려면?", "quizOpts": [{"text": "I'll never forget to meet you at the park yesterday.", "correct": false, "why": "to meet은 '앞으로 만날 일'을 뜻하므로 어제 일(yesterday)과 충돌합니다!"}, {"text": "I'll never forget meeting you at the park yesterday.", "correct": true, "why": "정확합니다! 어제 이미 겪은 생생한 장면(필름 🎞️)이므로 meeting이 자연스럽습니다."}], "anchorBefore": "Don't forget ", "anchorAfter": " your umbrella—it's going to rain this afternoon.", "anchorChoices": ["to bring", "bringing"], "anchorAnswer": "to bring", "anchorKo": "오후에 비가 올 예정이니 우산 '챙겨야 할 것(앞으로 할 일 →)'을 잊지 마!", "noteHint": "예: to는 앞으로 향하는 화살표, -ing는 이미 찍힌 영상 필름!"}, {"id": "s1_2", "title": "현재완료 (과거→현재 자석) vs 단순과거 (단절된 섬)", "tag": "시제 핵심 원리", "pairA": {"label": "have + p.p. (현재 자석 🧲)", "visual": "⏳ [과거 사건] ═════🧲 [지금 현재 상태까지 연결!]", "en": "I <u>have lost</u> my wallet.", "ko": "지갑을 잃어버렸다 <strong>(그래서 지금도 지갑이 없다!)</strong>", "core": "have(지금 가지고 있다) + p.p.(끝난 상태) = 과거에 일어난 결과·경험을 '지금 내 손에 쥐고 있음'을 뜻합니다."}, "pairB": {"label": "단순 과거 (-ed) (단절된 섬 🏝️)", "visual": "🏝️ [어제/작년 그 시점에 끝]  ✕  [지금은 모름]", "en": "I <u>lost</u> my wallet yesterday.", "ko": "어제 지갑을 잃어버렸다 <strong>(지금 찾았는지 아닌지는 별개!)</strong>", "core": "yesterday, last year, ago 같은 과거 딱지 부사는 시간을 과거 섬에 가두므로 현재완료와 함께 쓸 수 없습니다."}, "quizQ": "상황: '그녀는 2022년에 런던에 갔었다'처럼 뚜렷한 과거 연도가 붙은 문장은?", "quizOpts": [{"text": "She has visited London in 2022.", "correct": false, "why": "in 2022는 과거 섬 🏝️에 고정된 시점이므로 현재(have) 자석과 충돌합니다!"}, {"text": "She visited London in 2022.", "correct": true, "why": "정확합니다! 특정 과거 시점(in 2022)이 명시되면 단순 과거(visited)를 써야 합니다."}], "anchorBefore": "I ", "anchorAfter": " in this town since I was ten years old.", "anchorChoices": ["have lived", "lived"], "anchorAnswer": "have lived", "anchorKo": "열 살 때부터 지금까지(since) 계속 이어져 오므로 현재 자석 have lived!", "noteHint": "예: have p.p.는 과거와 지금을 잇는 다리, 과거시제는 어제에 멈춘 사진!"}, {"id": "s1_3", "title": "현재분사 (-ing 방출) vs 과거분사 (-ed 수신)", "tag": "감정·분사 핵심 원리", "pairA": {"label": "V-ing (에너지 방출 ☀️)", "visual": "☀️ [대상이 밖으로 감정을 뿜어냄 · 능동/진행]", "en": "The science lecture was really <u>exciting</u>.", "ko": "그 과학 강의는 정말 <strong>흥미진진했다(흥분을 뿜어냄)</strong>.", "core": "-ing는 능동·방출 에너지! 주어가 그 감정을 '만들어 내어 남에게 주는' 쪽일 때 씁니다."}, "pairB": {"label": "p.p. (에너지 수신 🔋)", "visual": "🔋 [대상이 외부로부터 감정을 받아 채워짐 · 수동/완료]", "en": "All the students were really <u>excited</u>.", "ko": "모든 학생이 정말 <strong>신났다(흥분을 받아들임)</strong>.", "core": "p.p.는 수동·수신 에너지! 주어가 외부 자극을 '받아서 그런 감정이 된' 쪽일 때 씁니다."}, "quizQ": "상황: '그 영화의 결말이 관객들에게 충격을 주었다'는 뜻으로 '충격적인 결말'을 표현하려면?", "quizOpts": [{"text": "The ending of the movie was deeply shocking.", "correct": true, "why": "정확합니다! 결말이 관객에게 충격을 '뿜어 주는(방출 ☀️)' 쪽이므로 shocking입니다."}, {"text": "The ending of the movie was deeply shocked.", "correct": false, "why": "결말 자체가 놀람을 당한(수신) 게 아니라 충격을 주는 주체입니다!"}], "anchorBefore": "The travelers looked ", "anchorAfter": " after walking ten hours in the heat.", "anchorChoices": ["exhausted", "exhausting"], "anchorAnswer": "exhausted", "anchorKo": "여행객들이 더위와 걷기에 의해 지침을 '당한(수신 🔋)' 상태이므로 exhausted!", "noteHint": "예: 사람이라고 무조건 -ed가 아니라, 감정을 주면 -ing, 받으면 -ed!"}, {"id": "s1_4", "title": "가정법 과거 (심리적 거리 ↔️) vs 직설법 현재", "tag": "가정법 핵심 원리", "pairA": {"label": "직설법 If + 현재 (현실 가능성 열림 🚪)", "visual": "🚪 [현실과 거리 0] 지금 충분히 일어날 수 있는 조건", "en": "If it <u>rains</u> tomorrow, we will cancel the picnic.", "ko": "내일 비가 오면(충분히 가능!) 소풍을 취소할 거야.", "core": "현실과 맞닿아 있는 조건은 현재 시제로 씁니다. (시간·조건 부사절에서는 미래 대신 현재!)"}, "pairB": {"label": "가정법 If + 과거 (현실과 거리 두기 ↔️)", "visual": "🌌 [현실] ◄━━ 거리 ━━► [상상 세계: 과거형으로 거리 표시]", "en": "If I <u>had</u> wings now, I would fly over the traffic.", "ko": "지금 내게 날개가 <strong>있다면(현실은 없음!)</strong> 차를 넘어 날아갈 텐데.", "core": "영어에서 과거형은 '시간의 거리'뿐 아니라 '현실과의 거리(반사실 상상)'를 나타냅니다. 그래서 현재 반대 상상에 과거형을 씁니다!"}, "quizQ": "상황: '내가 지금 그의 전화번호를 안다면(실제로는 모름) 당장 전화할 텐데'를 바르게 쓴 것은?", "quizOpts": [{"text": "If I know his number now, I would call him right away.", "correct": false, "why": "현실과 반대되는 상상인데 현재형(know)을 써서 뒷절 would와 거리가 어긋납니다!"}, {"text": "If I knew his number now, I would call him right away.", "correct": true, "why": "정확합니다! 현재 사실의 반대(심리적 거리 ↔️)를 과거형 knew + would로 표현합니다."}], "anchorBefore": "If I ", "anchorAfter": " in your shoes, I would accept the offer immediately.", "anchorChoices": ["were", "am"], "anchorAnswer": "were", "anchorKo": "내가 네 입장이 될 수 없는 현재 반대 상상이므로 가정법 과거 were!", "noteHint": "예: 가정법 과거의 '과거'는 옛날 이야기가 아니라 현실과 거리를 두는 상상 스위치!"}, {"id": "s1_5", "title": "전치사 for (길이 자 📏) vs during (사건 상자 📦)", "tag": "전치사 핵심 원리", "pairA": {"label": "for + 숫자·길이 (시간 자 📏)", "visual": "📏 [ 1시간 ── 2시간 ── 3시간 ] 측정 가능한 길이", "en": "She studied in Paris <u>for</u> three years.", "ko": "그녀는 <strong>3년 동안(길이 측정)</strong> 파리에서 공부했다.", "core": "for 뒤에는 '얼마나 길게?(How long)'를 숫자로 재는 시간의 길이가 옵니다."}, "pairB": {"label": "during + 특정 기간 명사 (사건 상자 📦)", "visual": "📦 [ 겨울방학 / 회의 / 19세기 ] 이름 붙은 사건 상자", "en": "She stayed in Paris <u>during</u> the summer vacation.", "ko": "그녀는 <strong>여름방학 동안(특정 사건 상자 안)</strong> 파리에 머물렀다.", "core": "during 뒤에는 '언제(When)'에 해당하는 이름 붙은 기간·사건 명사가 옵니다. (절이 오면 while!)"}, "quizQ": "상황: '그 콘서트 공연 동안 아무도 휴대폰을 보지 않았다'를 자연스럽게 표현하면?", "quizOpts": [{"text": "Nobody checked their phone for the concert.", "correct": false, "why": "the concert는 숫자 길이가 아니라 이름 붙은 특정 사건 상자 📦입니다!"}, {"text": "Nobody checked their phone during the concert.", "correct": true, "why": "정확합니다! 특정 행사·사건 기간(the concert)에는 during을 씁니다."}], "anchorBefore": "The museum remained closed ", "anchorAfter": " two entire months for renovation.", "anchorChoices": ["for", "during"], "anchorAnswer": "for", "anchorKo": "two entire months는 숫자로 잴 수 있는 시간 길이 📏이므로 for!", "noteHint": "예: 숫자 길이는 자(for), 이름 붙은 이벤트 상자는 during!"}, {"id": "s1_6", "title": "조동사 뉘앙스: must (95% 확신) vs should (도리) vs may (50% 문)", "tag": "조동사 핵심 원리", "pairA": {"label": "must + V / have p.p. (논리적 확신 🔒)", "visual": "🔒 [증거가 빼곡함 → 95% 틀림없이 ~이다]", "en": "His lights are off; he <u>must</u> be asleep already.", "ko": "불이 꺼져 있네; 그는 <strong>이미 자고 있음에 틀림없다</strong>.", "core": "must는 강한 의무뿐 아니라, 근거를 보고 '틀림없이 ~일 것'이라 밀어붙이는 강한 추측 압력입니다."}, "pairB": {"label": "should have p.p. (못 지킨 도리·후회 🧭)", "visual": "🧭 [했어야 마땅한데 안 해서 후회!]", "en": "I <u>should have</u> backed up my files yesterday.", "ko": "어제 파일을 <strong>백업했어야 했는데(안 해서 후회)</strong>.", "core": "should는 올바른 방향(도리)을 가리킵니다. 과거(have p.p.)와 만나면 '했어야 했는데 못 했다'는 후회가 됩니다."}, "quizQ": "상황: '땅이 온통 젖어 있는 걸 보니 간밤에 비가 왔음에 틀림없다'는 강한 과거 추측은?", "quizOpts": [{"text": "It must have rained last night.", "correct": true, "why": "정확합니다! 젖은 땅이라는 근거를 본 강한 과거 추측(95% 🔒)은 must have p.p.입니다."}, {"text": "It should have rained last night.", "correct": false, "why": "should have rained는 '비가 왔어야 했는데 안 와서 아쉽다'는 뜻이 되어 버립니다!"}], "anchorBefore": "You missed the train; you ", "anchorAfter": " left home ten minutes earlier.", "anchorChoices": ["should have", "must have"], "anchorAnswer": "should have", "anchorKo": "기차를 놓친 뒤 '10분 일찍 나왔어야 했는데(안 나와서 후회 🧭)'이므로 should have!", "noteHint": "예: must have p.p.는 강한 추측(~였음에 틀림없다), should have p.p.는 과거 후회(~했어야 했는데)!"}, {"id": "s1_7", "title": "능동태 (행위자 스포트라이트) vs 수동태 (대상 스포트라이트)", "tag": "태(Voice) 핵심 원리", "pairA": {"label": "능동태 (주어 = 행동 발사 🔦)", "visual": "🔦 [행위자] ━━━(동사)━━━▶ [목적어]", "en": "Alexander Fleming <u>discovered</u> penicillin in 1928.", "ko": "알렉산더 플레밍이 1928년에 페니실린을 <strong>발견했다</strong>.", "core": "화자의 카메라가 '누가 했는가(행위자)'에 맞춰져 있을 때 능동태를 쓰며, 타동사 뒤에 목적어가 남아 있습니다."}, "pairB": {"label": "수동태 be + p.p. (주어 = 대상 🎯)", "visual": "🎯 [대상] ◄━━━(be + p.p.)━━━ (행위자 생략 가능)", "en": "Penicillin <u>was discovered</u> by accident in 1928.", "ko": "페니실린은 1928년에 우연히 <strong>발견되었다</strong>.", "core": "행위자보다 '무엇이 어떤 일을 겪었는가(대상)'가 주인공일 때 대상을 주어 자리로 끌어올리고 be+p.p.로 표시합니다."}, "quizQ": "상황: '이 다리는 1950년에 지어졌다'처럼 다리가 주인공이고 건설 인부는 중요하지 않을 때?", "quizOpts": [{"text": "This bridge built in 1950.", "correct": false, "why": "다리가 무언가를 지은 게 아니라 '지어짐을 당한(🎯)' 대상이므로 수동태가 필요합니다!"}, {"text": "This bridge was built in 1950.", "correct": true, "why": "정확합니다! 대상(This bridge)이 주어이고 뒤에 목적어가 없으므로 was built가 합법입니다."}], "anchorBefore": "The ancient manuscript ", "anchorAfter": " into six languages by oasis scholars.", "anchorChoices": ["was translated", "translated"], "anchorAnswer": "was translated", "anchorKo": "고대 필사본은 번역하는 주체가 아니라 번역되는 대상(🎯)이므로 was translated!", "noteHint": "예: 주어가 행동을 '발사'하면 능동, '맞으면' 수동(be p.p.)!"}, {"id": "s1_8", "title": "a few / a little (물 반 잔 💧+) vs few / little (거의 바닥 🏜️-)", "tag": "부정 극성 핵심 원리", "pairA": {"label": "a few / a little (긍정: 조금은 있음 💧+)", "visual": "💧 [어느 정도 남아 있음 → 긍정 톤!]", "en": "We still have <u>a little</u> time, so don't panic.", "ko": "아직 시간이 <strong>조금은 남아 있으니</strong> 당황하지 마.", "core": "관사 'a'는 작지만 소중한 한 덩어리가 '존재한다(+)'는 긍정 스위치입니다."}, "pairB": {"label": "few / little (준부정: 거의 없음 🏜️-)", "visual": "🏜️ [바닥이 드러남 → 사실상 'not' 부정 톤!]", "en": "We have <u>little</u> time left, so we must hurry.", "ko": "남은 시간이 <strong>거의 없어서</strong> 서둘러야 해.", "core": "'a'가 빠진 few/little은 수능에서 not과 같은 숨은 부정어(-)로 작동해 문장 전체 극성을 뒤집습니다!"}, "quizQ": "상황: '그 실험은 거의 아무런 증거도 제시하지 못했다(부정 극성)'를 정확히 나타낸 문장은?", "quizOpts": [{"text": "The experiment offered little convincing evidence.", "correct": true, "why": "정확합니다! 셀 수 없는 evidence에 'a' 없는 little을 써서 '거의 없다(-)'는 부정 극성을 만듭니다."}, {"text": "The experiment offered a little convincing evidence.", "correct": false, "why": "a little을 쓰면 '설득력 있는 증거가 조금은 있다(+)'로 정반대 극성이 됩니다!"}], "anchorBefore": "Luckily, ", "anchorAfter": " volunteers stepped forward to help clean the park.", "anchorChoices": ["a few", "few"], "anchorAnswer": "a few", "anchorKo": "Luckily(다행히 +)와 호응하려면 '몇 명이 나서 주었다(+)'인 a few가 맞아야 합니다!", "noteHint": "예: 관사 a가 붙으면 긍정(조금은 있음), a가 빠지면 부정(거의 없음 = not)!"}, {"id": "s1_9", "title": "stop to-V (목적지 화살표) vs stop V-ing (필름 끄기)", "tag": "준동사 최소 대립쌍", "pairA": {"label": "stop + to-V (멈추고 → 저걸 하러! 🛑→)", "visual": "🚶 걷기 🛑멈춤 ━━▶ ☕ 커피 마시러!", "en": "He stopped <u>to drink</u> some water during the hike.", "ko": "그는 등산 중에 물을 <strong>마시기 위해</strong> (걸음을) 멈췄다.", "core": "to-V는 '목적(~하기 위해)' 화살표! 하던 걸 멈추고 '다음 목표 행동'을 시작하러 가는 그림입니다."}, "pairB": {"label": "stop + V-ing (하던 행동 자체를 중단 ⏹️)", "visual": "📱 스크롤 🎞️ ━━━ ⏹️ [완전히 끄기!]", "en": "He stopped <u>scrolling</u> through his phone before bed.", "ko": "그는 잠자기 전에 폰 <strong>스크롤하는 것을</strong> (딱) 그만두었다.", "core": "V-ing는 지금 돌아가던 행동 필름! stop이 그 필름의 정지(⏹️) 버튼을 눌러 행동을 끊어 버립니다."}, "quizQ": "상황: '의사가 그에게 단 음료 마시는 것을 그만두라고 조언했다'를 올바르게 쓴 문장은?", "quizOpts": [{"text": "The doctor advised him to stop to drink sugary sodas.", "correct": false, "why": "stop to drink는 '단 음료를 마시기 위해 하던 일을 멈추라'는 정반대 뜻이 됩니다!"}, {"text": "The doctor advised him to stop drinking sugary sodas.", "correct": true, "why": "정확합니다! 마시던 습관 필름을 끄는 것(⏹️)이므로 stop drinking이 맞습니다."}], "anchorBefore": "On my way home, I stopped ", "anchorAfter": " some fresh bread at the bakery.", "anchorChoices": ["to buy", "buying"], "anchorAnswer": "to buy", "anchorKo": "집에 가던 걸음을 멈추고 빵을 '사기 위해(화살표 →)' 들렀으므로 to buy!", "noteHint": "예: stop to V는 '~하려고 멈추다', stop V-ing는 '~하던 걸 그만두다'!"}, {"id": "s1_10", "title": "used to V (사라진 과거 습관) vs be used to V-ing (익숙함)", "tag": "혼동 핵심 구문", "pairA": {"label": "used to + 동사원형 (옛날엔 그랬지 🕰️)", "visual": "🕰️ [과거 습관·상태] ━━✕ [지금은 더 이상 아님]", "en": "There <u>used to be</u> a small bookstore on this corner.", "ko": "이 모퉁이에 작은 서점이 <strong>있곤 했다(지금은 없다)</strong>.", "core": "used to는 조동사 덩어리처럼 쓰여 뒤에 동사원형이 오며, '과거엔 그랬지만 지금은 아님'을 강조합니다."}, "pairB": {"label": "be used to + 명사/V-ing (~에 익숙하다 ⚙️)", "visual": "⚙️ [be + 익숙해진(형용사)] + to(전치사: ~쪽을 향해) + 명사/V-ing", "en": "She <u>is used to waking</u> up at six every morning.", "ko": "그녀는 매일 아침 6시에 <strong>일어나는 것에 익숙하다</strong>.", "core": "여기서 be used는 '길들여진·익숙한' 상태, to는 '~에'를 뜻하는 전치사이므로 반드시 명사나 동명사(V-ing)가 옵니다!"}, "quizQ": "상황: '그들은 시끄러운 대도시에서 사는 것에 익숙해졌다'를 바르게 표현한 것은?", "quizOpts": [{"text": "They are used to live in a noisy big city.", "correct": false, "why": "be used to의 to는 전치사이므로 동사원형 live가 아니라 동명사 living이 와야 합니다!"}, {"text": "They are used to living in a noisy big city.", "correct": true, "why": "정확합니다! be used to(~에 익숙하다) 뒤 전치사 목적어 자리에 living이 합법입니다."}], "anchorBefore": "After moving to Finland, Minho quickly got used to ", "anchorAfter": " in freezing winters.", "anchorChoices": ["cycling", "cycle"], "anchorAnswer": "cycling", "anchorKo": "get used to(~에 익숙해지다)의 to는 전치사이므로 동명사 cycling!", "noteHint": "예: be/get이 붙으면 '익숙하다 + 전치사 to + V-ing', 혼자 쓰면 '옛날에 ~하곤 했다 + 동사원형'!"}], "s2": [{"id": "s2_1", "title": "법칙 #01 · that vs what의 결정적 갈림길", "good": ["I know <strong>that</strong> [he solved the puzzle]. (선행사 없음 · 뒷절 완전)", "The book <strong>that</strong> [I bought ___ yesterday] was inspiring. (선행사 book · 뒷절 불완전)", "Tell me <strong>what</strong> [you discovered ___ in the lab]. (선행사 없음 · 뒷절 불완전)"], "bad": ["Tell me the secret <strong>what</strong> [you hid ___]. (선행사 secret이 있는데 what 사용 ❌)", "I believe <strong>what</strong> [she won the race]. (뒷절이 완전한데 what 사용 ❌)", "Show me <strong>that</strong> [___ surprised everyone]. (선행사도 없고 뒷절 주어도 비었는데 that 사용 ❌)"], "discoverQ": "O와 X 표본 6개를 비교해 보세요. 관계대명사 what이 합법적으로 쓰이려면 반드시 충족해야 할 2가지 동시 조건은?", "rules": [{"text": "① 앞에 선행사(명사)가 없고 ② 뒷절에서 주어·목적어·보어 중 하나가 빠져 있는 불완전한 절이어야 한다.", "correct": true}, {"text": "① 앞에 사물 선행사가 반드시 있어야 하고 ② 뒷절은 주어·동사·목적어가 모두 완전해야 한다.", "correct": false}, {"text": "문장의 길이가 10단어를 넘을 때는 that 대신 무조건 what으로 바꿔 써야 한다.", "correct": false}], "rush": [{"sent": "Scientists warn that <u>what</u> happens to coral reefs affects ocean health.", "ans": true, "why": "O! 앞 선행사 없음 + 뒷절 주어(what) 빈자리 → what 합법!"}, {"sent": "The clue <u>what</u> the detective found solved the entire mystery.", "ans": false, "why": "X! 앞에 선행사(The clue)가 있으므로 what 불가 → which/that 필요!"}, {"sent": "She realized <u>what</u> honesty builds lasting trust.", "ans": false, "why": "X! 뒷절(honesty builds lasting trust)이 주어·동사·목적어 모두 완전하므로 what 불가 → 접속사 that 필요!"}]}, {"id": "s2_2", "title": "법칙 #02 · 장소 선행사 뒤 which vs where 함정", "good": ["This is the café <strong>where</strong> [we met last winter]. (뒷절: 주어+자동사 완전)", "This is the café <strong>which</strong> [I recommended ___ to you]. (뒷절: recommended 목적어 빔!)", "The city <strong>where</strong> [she grew up] has changed a lot. (뒷절: grew up 완전)"], "bad": ["This is the café <strong>where</strong> [I visited ___ yesterday]. (visited 목적어가 비었는데 where ❌)", "The forest <strong>where</strong> [___ shelters rare birds] is protected. (주어가 비었는데 where ❌)", "The room <strong>which</strong> [they held the meeting] was quiet. (전치사 in 없이 완전절에 which ❌)"], "discoverQ": "앞에 '장소 명사(café, city, forest)'가 나왔다고 무조건 where를 쓰면 왜 틀릴까요? O와 X를 가르는 진짜 기준은?", "rules": [{"text": "앞의 선행사가 장소인지보다, '뒷절이 완전하면 where(부사), 주어나 목적어 자리가 비어 있으면 which(명사)'로 결정된다.", "correct": true}, {"text": "건물 내부 장소에는 where를 쓰고, 야외 자연 장소에는 which를 써야 한다.", "correct": false}, {"text": "과거 시제 문장에서는 where를 쓸 수 없고 항상 which만 허용된다.", "correct": false}], "rush": [{"sent": "Bees fly straight to the exact spot <u>where</u> the scout described.", "ans": false, "why": "X! 타동사 described의 목적어가 비어 있으므로 where 불가 → which/that!"}, {"sent": "We visited the museum <u>where</u> the ancient crown is displayed.", "ans": true, "why": "O! 뒷절(the ancient crown is displayed)이 수동태로 완전하므로 where 합법!"}, {"sent": "The harbor <u>which</u> ships anchored safely was calm.", "ans": false, "why": "X! 뒷절(ships anchored safely)이 완전하므로 which 혼자 불가 → where 또는 in which!"}]}, {"id": "s2_3", "title": "법칙 #03 · 접속사(because/although) vs 전치사(because of/despite)", "good": ["We stayed indoors <strong>because</strong> [the storm grew violent]. (주어+동사 절)", "We stayed indoors <strong>because of</strong> [the violent storm]. (명사구)", "<strong>Despite</strong> [the sudden rain], the concert continued. (명사구)"], "bad": ["We stayed indoors <strong>because of</strong> [it rained heavily]. (전치사 뒤에 절 ❌)", "<strong>Despite</strong> [empires rose and fell], trade routes survived. (전치사 뒤에 절 ❌)", "<strong>Although</strong> [his heavy workload], he finished on time. (접속사 뒤에 명사구만 ❌)"], "discoverQ": "뜻이 똑같은데도 O와 X의 운명을 가르는 문법적 경계선은 무엇인가요?", "rules": [{"text": "뒤에 '주어+동사(절)'가 오면 접속사(because/although), 동사 없는 '명사(구)'만 오면 전치사(because of/despite)를 써야 한다.", "correct": true}, {"text": "문장 맨 앞에 올 때는 despite를 쓰고, 문장 중간에 올 때는 although를 써야 한다.", "correct": false}, {"text": "부정적인 원인에는 because of를 쓰고, 긍정적인 원인에는 because를 써야 한다.", "correct": false}], "rush": [{"sent": "<u>Despite</u> the complex equations, her explanation remained crystal clear.", "ans": true, "why": "O! 동사 없는 명사구(the complex equations) 앞이므로 전치사 Despite 합법!"}, {"sent": "The flight was delayed <u>because</u> the thick fog at the airport.", "ans": false, "why": "X! 동사가 없는 명사구 앞이므로 접속사 because 불가 → because of!"}, {"sent": "<u>Although</u> he lacked formal training, he built the chronometer alone.", "ans": true, "why": "O! 주어(he)+동사(lacked) 절 앞이므로 접속사 Although 합법!"}]}, {"id": "s2_4", "title": "법칙 #04 · 분사구문 능동(V-ing) vs 수동(p.p.) 판별 공식", "good": ["<strong>Walking</strong> along the river, [she] spotted a kingfisher. (she가 직접 걸음 = 능동)", "<strong>Inspired</strong> by termite mounds, [architects] designed cool buildings. (architects가 영감을 받음 = 수동)", "Upbeat melodies capture attention, <strong>preventing</strong> [the brain] from tiring. (뒤 목적어 the brain 있음 = 능동)"], "bad": ["<strong>Walked</strong> along the river, [she] spotted a kingfisher. (she가 걸음을 당함? ❌)", "<strong>Inspiring</strong> by termite mounds, [architects] designed cool buildings. (by가 있고 영감을 받았는데 능동 ❌)", "Rhythmic melodies capture attention, <strong>prevented</strong> [the brain] from focusing. (목적어가 있는데 수동 ❌)"], "discoverQ": "분사구문 자리에서 V-ing와 p.p.를 1초 만에 정확히 가르는 핵심 판단 기준은?", "rules": [{"text": "주절의 주어를 분사 앞에 대입해 직접 행동(능동·뒤 목적어 O)이면 V-ing, 행동을 당하면(수동·뒤 목적어 X) p.p.를 쓴다.", "correct": true}, {"text": "문장이 과거 시제이면 무조건 p.p.를 쓰고, 현재 시제이면 무조건 V-ing를 쓴다.", "correct": false}, {"text": "주절 주어가 사람이면 항상 V-ing, 사물이면 항상 p.p.만 쓸 수 있다.", "correct": false}], "rush": [{"sent": "<u>Seen</u> from space, Earth looks like a fragile blue marble.", "ans": true, "why": "O! 주어 Earth가 우주에서 '보여지는(수동)' 관계이므로 Seen 합법!"}, {"sent": "<u>Faced</u> with too many options, shoppers walked away empty-handed.", "ans": true, "why": "O! shoppers가 많은 선택지에 '직면하게 된(be faced with)' 상태이므로 Faced 합법!"}, {"sent": "Non-toxic moths mimic warning clicks, <u>deceived</u> hungry bats.", "ans": false, "why": "X! 나방이 박쥐(목적어)를 '속이는(능동)' 주체이므로 deceiving 필요!"}]}, {"id": "s2_5", "title": "법칙 #05 · 수식어 거품 걷어내기와 1층 주어 수일치", "good": ["[The <strong>pleasure</strong>] (we derive from ruins) <strong>reflects</strong> our mind's delight. (단수 pleasure → reflects)", "[<strong>Conserving</strong> coastal habitats] <strong>is</strong> no longer optional. (동명사구 주어 → 단수 is)", "[A <strong>network</strong>] (of tiny tunnels) <strong>keeps</strong> the mound cool. (단수 network → keeps)"], "bad": ["[The <strong>pleasure</strong>] (we derive from ruins) <strong>reflect</strong> our delight. (거품 속 복수 ruins에 속음 ❌)", "[<strong>Conserving</strong> coastal habitats] <strong>are</strong> no longer optional. (뒤 명사 habitats에 속음 ❌)", "[A <strong>network</strong>] (of tiny tunnels) <strong>keep</strong> the mound cool. (거품 속 tunnels에 속음 ❌)"], "discoverQ": "주어와 동사 사이가 길어질 때 학생들이 번번이 속는 함정과, 이를 100% 막는 해법은?", "rules": [{"text": "동사 바로 앞 명사에 속지 말고, 전명구(of~)와 관계사절 거품을 괄호로 걷어낸 뒤 진짜 '1층 핵심 주어(또는 동명사구=단수)'에 수를 맞춘다.", "correct": true}, {"text": "주어 부분에 복수 명사가 단 하나라도 포함되어 있으면 동사는 무조건 복수형으로 쓴다.", "correct": false}, {"text": "전치사 of 뒤에 나오는 명사가 언제나 문장의 진짜 주어 역할을 한다.", "correct": false}], "rush": [{"sent": "The cost of maintaining old bridges <u>have</u> doubled since 2020.", "ans": false, "why": "X! 거품(of maintaining old bridges)을 지우면 1층 주어는 단수 The cost → has!"}, {"sent": "Keeping the music volume moderate <u>remains</u> essential outdoors.", "ans": true, "why": "O! 동명사구 주어(Keeping ~)는 항상 단수 취급 → remains 합법!"}, {"sent": "Students who study with the goal of teaching peers <u>outscore</u> others.", "ans": true, "why": "O! 관계사절(who~peers) 걷어내면 1층 주어는 복수 Students → outscore 합법!"}]}, {"id": "s2_6", "title": "법칙 #06 · 한 문장 본동사 1개 원칙 (동사 vs 준동사)", "good": ["The algae <strong>provide</strong> energy, while the coral <strong>offers</strong> shelter. (접속사 while 1개 → 동사 2개)", "The boy <strong>reading</strong> a book by the window <strong>is</strong> my brother. (본동사 is 1개 + 수식 분사 reading)", "Dried peels <strong>absorb</strong> heavy metals, <strong>making</strong> them a cheap filter. (본동사 absorb 1개 + 분사구문 making)"], "bad": ["The boy <strong>reads</strong> a book by the window <strong>is</strong> my brother. (접속사 없이 동사 2개 충돌 ❌)", "Dried peels <strong>absorb</strong> heavy metals, <strong>make</strong> them a cheap filter. (콤마만으로 동사 2개 연결 ❌)", "The scientist <strong>testing</strong> the medicine in the lab yesterday. (본동사 0개! 준동사만 있음 ❌)"], "discoverQ": "영어 문장에서 정동사(본동사)와 준동사(to-V, V-ing, p.p.)를 가르는 절대 공식은?", "rules": [{"text": "접속사(관계사 포함) 개수 + 1 = 문장 안 본동사 개수! 접속사가 없으면 두 번째 동사는 반드시 준동사로 바꿔야 한다.", "correct": true}, {"text": "콤마(,)만 찍으면 접속사 없이도 본동사를 무제한으로 이어 붙일 수 있다.", "correct": false}, {"text": "주어 뒤에 바로 나오는 동사 형태는 무조건 V-ing로 써야 문장이 완성된다.", "correct": false}], "rush": [{"sent": "Octopuses have unscrewed glass jars, <u>show</u> remarkable intelligence.", "ans": false, "why": "X! 접속사 없이 본동사(have unscrewed) 뒤에 동사원형 show 충돌 → showing!"}, {"sent": "Two pianists <u>playing</u> the identical prelude may produce different moods.", "ans": true, "why": "O! 본동사는 may produce 1개, playing은 pianists를 수식하는 준동사 → 합법!"}, {"sent": "The rules <u>govern</u> how chess pieces move on sixty-four squares.", "ans": true, "why": "O! how(접속사 1개) + 본동사 govern, move(2개) → 개수 일치 합법!"}]}, {"id": "s2_7", "title": "법칙 #07 · 자동사 수동태 불가 원칙 (appear / happen / consist of)", "good": ["A strange crack <strong>appeared</strong> on the temple wall. (자동사 능동)", "The accident <strong>happened</strong> near the shared intersection. (자동사 능동)", "The committee <strong>consists of</strong> five independent scholars. (자동사구 능동)"], "bad": ["A strange crack <strong>was appeared</strong> on the wall. (자동사에 수동태 ❌)", "The accident <strong>was happened</strong> last night. (자동사에 수동태 ❌)", "The committee <strong>is consisted of</strong> five scholars. (consist of에 수동태 ❌)"], "discoverQ": "우리말로 '발생되었다 / 구성되어 있다 / 사라졌다'처럼 수동 느낌인데도 왜 영어에서는 be + p.p.를 쓰면 틀릴까요?", "rules": [{"text": "수동태는 원래 목적어를 주어로 옮기는 장치이므로, 목적어가 없는 자동사(happen, appear, disappear, remain, consist of)는 수동태 자체가 불가능하다.", "correct": true}, {"text": "우리말 해석이 '~되다'로 끝나면 영어에서도 예외 없이 be + p.p.를 써야 한다.", "correct": false}, {"text": "사물이 주어일 때는 자동사라도 반드시 was/were + p.p.로 바꿔 써야 한다.", "correct": false}], "rush": [{"sent": "Once the bill was settled, the memory <u>was disappeared</u> quickly.", "ans": false, "why": "X! disappear는 대표 자동사이므로 수동태 불가 → disappeared!"}, {"sent": "What <u>happens</u> to coral reefs serves as an early warning.", "ans": true, "why": "O! happen은 자동사이므로 능동형 happens 합법!"}, {"sent": "Shark skin <u>is consisted of</u> millions of microscopic ridges.", "ans": false, "why": "X! consist of(~로 구성되다)는 자동사구이므로 수동태 불가 → consists of!"}]}, {"id": "s2_8", "title": "법칙 #08 · 대동사 do vs be (앞 동사 신분 확인)", "good": ["Padded fabric absorbs sound just as clothing <strong>does</strong>. (일반동사 absorbs → does)", "The new framework reorganizes questions in ways the old one cannot <strong>do</strong>. (일반동사 reorganizes → do)", "He is far more curious than his brother <strong>is</strong>. (be동사 is → is)"], "bad": ["Padded fabric absorbs sound just as clothing <strong>is</strong>. (일반동사를 be동사로 받음 ❌)", "The new framework reorganizes questions—something the old one can no longer <strong>be</strong>. (일반동사를 be로 받음 ❌)", "She was as calm as her teammate <strong>did</strong>. (be동사를 did로 받음 ❌)"], "discoverQ": "비교 구문(than/as)이나 뒤절에서 앞 동사를 대신 받을 때 do와 be를 정확히 고르는 원리는?", "rules": [{"text": "대신 받는 앞 동사가 일반동사이면 do/does/did(원형 do), be동사이면 am/is/are/was/were(원형 be)로 짝을 맞춘다.", "correct": true}, {"text": "주어가 사물이면 무조건 is/be로 받고, 주어가 사람이면 무조건 does/do로 받는다.", "correct": false}, {"text": "조동사 can 뒤에는 앞 동사 종류와 상관없이 항상 be만 와야 한다.", "correct": false}], "rush": [{"sent": "Giant kelp absorbs carbon faster than many land forests <u>do</u>.", "ans": true, "why": "O! 앞의 일반동사 absorbs(복수 주어 forests)를 받는 대동사 do 합법!"}, {"sent": "She speaks French much more fluently than I <u>am</u>.", "ans": false, "why": "X! 앞의 일반동사 speaks를 받아야 하므로 am 불가 → do!"}, {"sent": "Modern cities are brighter at night than medieval towns <u>were</u>.", "ans": true, "why": "O! 앞의 be동사(are)를 과거 시제로 받는 대동사 were 합법!"}]}, {"id": "s2_9", "title": "법칙 #09 · 부정어·Only 문두 도치 (조동사 앞으로!)", "good": ["<strong>Never</strong> <strong>have</strong> I seen such a vivid ruin. (부정어 문두 → 의문문 어순 도치)", "<strong>Only when</strong> anomalies pile up <strong>do</strong> assumptions face scrutiny. (Only+부사절 문두 → 주절 도치)", "Scientists do not discard it, <strong>nor</strong> <strong>do</strong> they call it a revolution. (nor → 도치)"], "bad": ["<strong>Never</strong> I have seen such a vivid ruin. (도치 누락 ❌)", "<strong>Only when</strong> anomalies pile up, assumptions <strong>face</strong> scrutiny. (Only 부사절 문두인데 주절 도치 누락 ❌)", "It is not raw speed, <strong>nor</strong> it <strong>is</strong> perfection. (nor 뒤 도치 누락 ❌)"], "discoverQ": "문장 맨 앞에 부정어(Never, Rarely, Nor)나 'Only + 부사구/절'이 튀어나오면 왜 뒤 어순이 바뀔까요?", "rules": [{"text": "강조를 위해 부정어·Only 부사구를 문두로 꺼내면, 주절의 주어와 동사 자리가 '의문문 어순(조동사/be + 주어 + 동사)'으로 도치된다.", "correct": true}, {"text": "Only가 붙은 부사절 안의 주어와 동사를 도치시키고, 뒤의 주절은 그대로 둔다.", "correct": false}, {"text": "부정어가 문장 맨 앞에 나오면 주어를 아예 생략하고 동사만 써야 한다.", "correct": false}], "rush": [{"sent": "Not only <u>did</u> the kingfisher nose cut noise, but it also saved power.", "ans": true, "why": "O! 부정어 Not only 문두 → 과거 일반동사 도치 did + 주어 + 동사원형(cut) 합법!"}, {"sent": "Rarely <u>we notice</u> how much our habits depend on physical design.", "ans": false, "why": "X! 준부정어 Rarely 문두 → 도치 필수: Rarely do we notice!"}, {"sent": "Only after testing the data <u>did</u> the team publish its conclusion.", "ans": true, "why": "O! Only + 부사구 문두 → 주절 도치 did the team publish 합법!"}]}, {"id": "s2_10", "title": "법칙 #10 · 가목적어 it & 진목적어 to-V (5형식 무게 균형)", "good": ["Smartphones <strong>made it</strong> easy <strong>to locate</strong> definitions in seconds. (it + 형용사 + to-V)", "I <strong>found it</strong> surprising <strong>that</strong> silence lowered creativity. (it + 형용사 + that절)", "They <strong>consider it</strong> essential <strong>to review</strong> notes within 24 hours. (it + 형용사 + to-V)"], "bad": ["Smartphones <strong>made that</strong> easy <strong>to locate</strong> definitions. (가목적어 자리에 that ❌)", "I <strong>found</strong> easy <strong>to solve</strong> the puzzle. (가목적어 it 생략 ❌)", "They <strong>consider it</strong> essentially <strong>to review</strong> notes. (목적격 보어 자리에 부사 ❌)"], "discoverQ": "영어의 5형식(make, find, consider, believe)에서 목적어가 긴 to-V나 that절일 때 반드시 지켜야 할 원리는?", "rules": [{"text": "목적어가 너무 무거우면 문장 뒤로 보내고, 빈 목적어 자리에 반드시 가목적어 'it'(this/that 불가)을 채운 뒤 목적격 보어는 형용사로 쓴다.", "correct": true}, {"text": "가목적어 자리에는 it, this, that 중 아무 대명사나 자유롭게 바꿔 쓸 수 있다.", "correct": false}, {"text": "목적격 보어 자리에는 뒤에 to-V가 있으므로 항상 부사(-ly)를 써야 한다.", "correct": false}], "rush": [{"sent": "Wide lanes made <u>it</u> convenient for commuters to drive again.", "ans": true, "why": "O! make + it(가목적어) + convenient(형용사 보어) + for~ to drive(진목적어) 완벽!"}, {"sent": "Researchers found <u>that</u> difficult to measure tacit knowledge in numbers.", "ans": false, "why": "X! 가목적어 자리에 that 불가 → 반드시 it!"}, {"sent": "The app makes <u>it</u> effortlessly to memorize thirty words a day.", "ans": false, "why": "X! 목적격 보어 자리에는 부사 effortlessly 불가 → 형용사 effortless!"}]}], "s3": [{"id": "s3_1", "title": "사건 #01 · 동명사구 주어 vs 인접 복수명사", "tag": "수능 29번 · 수일치", "sentBefore": "Scientists warn that ocean warming threatens marine webs, and conserving coastal habitats ", "sentAfter": " no longer optional.", "optA": "is", "optB": "are", "ans": "A", "reasons": [{"id": "r1", "text": "주어가 복수 명사 'habitats'가 아니라 동명사구 'conserving coastal habitats(~하는 것)' 전체이므로 단수 동사가 합법이다.", "correct": true}, {"id": "r2", "text": "앞 절의 주어 'Scientists'가 단수 개념으로 묶이므로 단수 동사가 합법이다.", "correct": false}, {"id": "r3", "text": "바로 앞 명사 'habitats'가 복수형이므로 복수 동사로 일치시켜야 한다.", "correct": false}], "verdictNote": "동명사구(V-ing ~)/to부정사구 주어는 안에 복수 명사가 몇 개 들어 있어도 무조건 '단수 1개 사건'으로 취급합니다!"}, {"id": "s3_2", "title": "사건 #02 · 콤마 뒤 분사구문 능동 vs 수동", "tag": "수능 29번 · 분사구문", "sentBefore": "Researchers explain that rhythmic melodies capture attention, ", "sentAfter": " the brain from focusing too closely on physical discomfort.", "optA": "prevented", "optB": "preventing", "ans": "B", "reasons": [{"id": "r1", "text": "앞 절이 과거 시제와 비슷하므로 과거분사 prevented를 써야 시제가 일치한다.", "correct": false}, {"id": "r2", "text": "주어(rhythmic melodies)가 뇌(목적어 the brain)를 '막아 주는(능동)' 주체이고 뒤에 목적어가 있으므로 현재분사 preventing이 합법이다.", "correct": true}, {"id": "r3", "text": "콤마 뒤에는 언제나 과거분사(p.p.)만 올 수 있다는 규칙 때문이다.", "correct": false}], "verdictNote": "콤마 뒤 분사구문 뒤에 명사 목적어(the brain)가 살아 있으면 95% 능동 현재분사(V-ing)입니다!"}, {"id": "s3_3", "title": "사건 #03 · 장소 선행사 뒤 which vs where", "tag": "수능 29번 · 관계사", "sentBefore": "Other bees watch the waggle dance closely and fly straight to the exact spot ", "sentAfter": " the scout described.", "optA": "which", "optB": "where", "ans": "A", "reasons": [{"id": "r1", "text": "선행사 'spot'이 장소 명사이므로 뒷절 구조와 무관하게 무조건 관계부사 where를 써야 한다.", "correct": false}, {"id": "r2", "text": "선행사가 장소여도 뒷절 타동사 'described'의 목적어 자리가 비어 있는 불완전한 절이므로 목적격 관계대명사 which가 합법이다.", "correct": true}, {"id": "r3", "text": "주어 'the scout'가 곤충이므로 사람용 관계부사 where를 쓸 수 없다.", "correct": false}], "verdictNote": "수능 29번 최빈출 함정! 선행사(spot/place/city)만 보고 where를 찍지 말고, 반드시 뒷동사(described)의 목적어 유무를 확인하세요!"}, {"id": "s3_4", "title": "사건 #04 · It is ~ that 강조 구문 vs 분사 함정", "tag": "수능 29번 · 강조 구문", "sentBefore": "It is precisely this unfinished quality ", "sentAfter": " ruins to feel paradoxically more alive than pristine restorations.", "optA": "that allows", "optB": "allowing", "ans": "A", "reasons": [{"id": "r1", "text": "앞의 'It is'를 지워도 문장이 성립하는 'It is ~ that 강조 구문'이므로 that + 정동사(allows)가 합법이다.", "correct": true}, {"id": "r2", "text": "'It'이 가주어이므로 진주어 자리에 현재분사 allowing이 와야 한다.", "correct": false}, {"id": "r3", "text": "선행사 'quality'가 단수이므로 동사를 생략하고 allowing만 남겨야 한다.", "correct": false}], "verdictNote": "It is A that V 강조 구문 테스트: 'It is'와 'that'을 지웠을 때 'This unfinished quality allows ruins...'가 완벽한 한 문장이 되면 100% 강조 구문입니다!"}, {"id": "s3_5", "title": "사건 #05 · not A but B 속 명사절 that vs which", "tag": "수능 29번 · 접속사 that", "sentBefore": "What offends us about a fake painting is not a hidden flaw in the paint, but ", "sentAfter": " it severs the artwork from genuine human history.", "optA": "that", "optB": "which", "ans": "A", "reasons": [{"id": "r1", "text": "앞의 명사 'paint'를 선행사로 받으므로 관계대명사 which가 합법이다.", "correct": false}, {"id": "r2", "text": "뒷절(it severs the artwork from history)이 주어·동사·목적어 모두 완전하며, 보어 명사절을 이끌어야 하므로 접속사 that이 합법이다.", "correct": true}, {"id": "r3", "text": "접속사 but 뒤에는 어떤 관계대명사도 쓸 수 없고 오직 that만 쓰기 때문이다.", "correct": false}], "verdictNote": "관계대명사 which 뒤는 반드시 명사 자리 하나가 비어 있어야 합니다! 완전한 절을 하나의 명사 덩어리로 묶을 때는 접속사 that!"}, {"id": "s3_6", "title": "사건 #06 · 양보 접속사 although vs 전치사 despite", "tag": "수능 29번 · 접속사/전치사", "sentBefore": "Even ", "sentAfter": " empires rose and fell along its borders, the Silk Road quietly reshaped global civilization.", "optA": "though", "optB": "despite", "ans": "A", "reasons": [{"id": "r1", "text": "뒤에 주어(empires)와 정동사(rose and fell)를 갖춘 절이 이어지므로 접속사 though(Even though)가 합법이다.", "correct": true}, {"id": "r2", "text": "Even 뒤에는 항상 전치사 despite가 결합해 'Even despite' 관용구를 이룬다.", "correct": false}, {"id": "r3", "text": "empires가 복수 명사이므로 전치사 despite로 받아야 한다.", "correct": false}], "verdictNote": "전치사 despite 뒤에는 동사(rose and fell)가 올 수 없습니다. 절이 보이면 무조건 접속사 though/although!"}, {"id": "s3_7", "title": "사건 #07 · 대동사 do vs be (앞 동사 추적)", "tag": "수능 29번 · 대동사", "sentBefore": "A rival paradigm reorganizes what counts as a valid question—something the old framework can no longer ", "sentAfter": ".", "optA": "do", "optB": "be", "ans": "A", "reasons": [{"id": "r1", "text": "앞 절의 핵심 일반동사 'reorganizes(재조직하다)'를 대신 받아야 하므로 조동사 can 뒤 대동사 do가 합법이다.", "correct": true}, {"id": "r2", "text": "조동사 can 뒤에는 존재를 뜻하는 원형 be가 오는 것이 가장 자연스럽다.", "correct": false}, {"id": "r3", "text": "앞에 'something'이 있으므로 명사와 짝을 이루는 be동사를 써야 한다.", "correct": false}], "verdictNote": "대동사 문제는 반드시 '무엇을 대신 받는가?'를 앞 절로 거슬러 올라가 확인하세요! reorganizes(일반동사) → do!"}, {"id": "s3_8", "title": "사건 #08 · 감각동사 보어 과거분사 vs 현재분사", "tag": "수능 29번 · 보어 분사", "sentBefore": "What matters most during a computer delay is whether users feel ", "sentAfter": " about what is happening behind the screen.", "optA": "informing", "optB": "informed", "ans": "B", "reasons": [{"id": "r1", "text": "사용자가 컴퓨터에게 정보를 직접 알려 주는(능동) 주체이므로 informing이 합법이다.", "correct": false}, {"id": "r2", "text": "사용자가 진행 표시줄을 통해 정보를 '제공받는(수동·수신)' 상태이므로 과거분사 informed가 합법이다.", "correct": true}, {"id": "r3", "text": "감각동사 feel 뒤에는 언제나 과거분사(p.p.)만 올 수 있다.", "correct": false}], "verdictNote": "feel + informed(정보를 받아 알고 있는 상태)! 뒤에 inform의 목적어('누구에게' 알려줌)가 없으므로 수동 informed가 명확합니다."}, {"id": "s3_9", "title": "사건 #09 · Only when 문두 도치 + 수일치 이중 함정", "tag": "수능 29번 · 도치 & 수일치", "sentBefore": "Only when stubborn anomalies accumulate beyond repair ", "sentAfter": " the foundational assumptions themselves come under scrutiny.", "optA": "do", "optB": "does", "ans": "A", "reasons": [{"id": "r1", "text": "Only+부사절 문두 도치 자리이며, 주절의 진짜 주어가 복수 'the foundational assumptions'이므로 복수 조동사 do가 합법이다.", "correct": true}, {"id": "r2", "text": "바로 앞 단어 'repair'가 단수 명사이므로 단수 조동사 does로 일치시켜야 한다.", "correct": false}, {"id": "r3", "text": "Only when이 문두에 오면 주어의 수와 무관하게 무조건 단수 does를 쓴다.", "correct": false}], "verdictNote": "도치 문장의 수일치는 조동사 '뒤'에 나오는 진짜 주어(the foundational assumptions, 복수)를 보고 결정합니다!"}, {"id": "s3_10", "title": "사건 #10 · 콤마 뒤 계속적 용법 which vs that", "tag": "수능 29번 · 계속적 관계사", "sentBefore": "When ocean temperatures rise abnormally, corals expel their symbiotic algae, ", "sentAfter": " causes the reefs to turn ghostly white.", "optA": "which", "optB": "that", "ans": "A", "reasons": [{"id": "r1", "text": "콤마 뒤에서 앞 절 전체 내용을 선행사로 받아 부연 설명하는 계속적 용법에는 that을 쓸 수 없고 which만 합법이다.", "correct": true}, {"id": "r2", "text": "앞 절이 사물 개념이므로 콤마 뒤에서도 that과 which를 자유롭게 혼용할 수 있다.", "correct": false}, {"id": "r3", "text": "뒷동사 causes가 단수이므로 반드시 that을 써야 단수 일치가 된다.", "correct": false}], "verdictNote": "콤마(,) 바로 뒤에는 관계대명사 that 불가! 앞 문장 전체를 받을 때는 ', which + 단수동사(causes)'가 공식입니다."}, {"id": "s3_11", "title": "사건 #11 · 접속사 while 뒤 분사 능동 vs 수동", "tag": "수능 29번 · 접속사+분사", "sentBefore": "Returning to the dark hive, a scout bee walks in a figure-eight pattern while ", "sentAfter": " her abdomen rapidly.", "optA": "shaking", "optB": "shaken", "ans": "A", "reasons": [{"id": "r1", "text": "주절 주어(a scout bee)가 자기 배(목적어 her abdomen)를 직접 '흔드는(능동)' 동작이고 목적어가 있으므로 shaking이 합법이다.", "correct": true}, {"id": "r2", "text": "접속사 while 뒤에는 주어+be동사가 생략되므로 항상 수동 p.p.(shaken)만 남긴다.", "correct": false}, {"id": "r3", "text": "벌이 어두운 벌집 안에서 바람에 흔들리는 수동 상황이므로 shaken이 합법이다.", "correct": false}], "verdictNote": "접속사(while/when/if) 뒤에서 주어+be가 생략되어도 능동(V-ing) vs 수동(p.p.) 기준은 동일! 목적어(her abdomen) 존재 → shaking!"}, {"id": "s3_12", "title": "사건 #12 · 소유격 관계대명사 whose vs 주격 which", "tag": "수능 29번 · 소유격 관계사", "sentBefore": "Two acclaimed pianists playing the identical prelude may produce interpretations ", "sentAfter": " emotional contours feel worlds apart.", "optA": "whose", "optB": "which", "ans": "A", "reasons": [{"id": "r1", "text": "선행사 'interpretations'가 사물이므로 무조건 사물 관계대명사 which를 써야 한다.", "correct": false}, {"id": "r2", "text": "뒷절(emotional contours feel worlds apart)이 주어·동사·보어 모두 완전하고, 앞 명사와 '해석의(their) 감정적 윤곽' 소유 관계이므로 whose가 합법이다.", "correct": true}, {"id": "r3", "text": "선행사가 복수일 때는 which 대신 항상 whose를 써야 한다.", "correct": false}], "verdictNote": "소유격 whose 판별 꿀팁: 선행사에 '~의(their/its)'를 붙여 뒷명사와 자연스럽게 이어지고(interpretations' emotional contours), 뒷절이 완전하면 100% whose!"}], "s4": [{"id": "s4_1", "title": "카드 #01 · to-V vs V-ing (remember / forget)", "cat": "준동사 원리", "whyQ": "remember / forget 뒤에서 to-V와 V-ing의 의미가 갈리는 인지적 이유는?", "whyOpts": [{"text": "to는 앞으로 향하는 '미래 할 일(→)', -ing는 이미 일어난 '과거 장면 필름(🎞️)'을 가리키기 때문이다.", "correct": true}, {"text": "to-V는 긍정문에만 쓰고, V-ing는 부정문에만 쓰기 때문이다.", "correct": false}, {"text": "주어가 사람이면 to-V, 사물이면 V-ing를 쓰기 때문이다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  I clearly remember (   ) that blue bridge last summer.", "applyOpts": [{"text": "crossing", "correct": true}, {"text": "to cross", "correct": false}], "anchorKo": "나가기 전에 문 잠가야 할 것을 기억했다.", "tokens": ["I", "remembered", "to", "lock", "the", "door", "before", "leaving."]}, {"id": "s4_2", "title": "카드 #02 · 현재완료 vs 특정 과거 시점", "cat": "시제 원리", "whyQ": "왜 'yesterday / in 2022 / ago'는 현재완료(have p.p.)와 함께 쓸 수 없을까요?", "whyOpts": [{"text": "현재완료는 '과거→지금' 연결 자석인데, 특정 과거 부사는 시간을 과거 섬에 딱 잘라 가두기 때문이다.", "correct": true}, {"text": "현재완료는 미래 사건만 표현할 수 있는 시제이기 때문이다.", "correct": false}, {"text": "과거 부사는 문장 맨 앞에만 써야 하기 때문이다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  She (   ) in Seoul since she graduated in 2021.", "applyOpts": [{"text": "has lived", "correct": true}, {"text": "lived", "correct": false}], "anchorKo": "나는 내 열쇠를 잃어버렸다 (그래서 지금도 없다).", "tokens": ["I", "have", "lost", "my", "key", "and", "cannot", "enter."]}, {"id": "s4_3", "title": "카드 #03 · 감정분사 -ing(방출) vs -ed(수신)", "cat": "분사 원리", "whyQ": "'That news was shocking' vs 'I was shocked'에서 형태가 갈리는 진짜 기준은?", "whyOpts": [{"text": "주어가 감정을 밖으로 '뿜어 주면(방출)' -ing, 외부 자극을 '받아들이면(수신)' -ed이기 때문이다.", "correct": true}, {"text": "단어 길이가 길면 -ing, 짧으면 -ed를 쓰기 때문이다.", "correct": false}, {"text": "과거 시제 문장에서는 무조건 -ed만 쓸 수 있기 때문이다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  The audience felt deeply (   ) by her honest speech.", "applyOpts": [{"text": "moved", "correct": true}, {"text": "moving", "correct": false}], "anchorKo": "그 과학 강의는 학생들에게 정말 흥미진진했다.", "tokens": ["The", "science", "lecture", "was", "truly", "exciting", "to", "students."]}, {"id": "s4_4", "title": "카드 #04 · 가정법 과거 (현실과의 심리적 거리)", "cat": "가정법 원리", "whyQ": "지금(now) 사실의 반대를 상상하는데 왜 굳이 동사의 '과거형'을 쓸까요?", "whyOpts": [{"text": "영어에서 과거형은 시간의 거리뿐 아니라 '현실과의 거리(반사실 상상)'를 나타내는 스위치이기 때문이다.", "correct": true}, {"text": "가정법은 항상 어제 일어난 일만 이야기할 수 있기 때문이다.", "correct": false}, {"text": "조동사 would 앞에는 모든 동사를 과거형으로 바꾸는 철자 규칙 때문이다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  If I (   ) more free time now, I would learn French.", "applyOpts": [{"text": "had", "correct": true}, {"text": "have", "correct": false}], "anchorKo": "지금 내게 날개가 있다면 교통 체증 위로 날아갈 텐데.", "tokens": ["If", "I", "had", "wings", "now,", "I", "would", "fly."]}, {"id": "s4_5", "title": "카드 #05 · that vs what (선행사 & 완·불완전)", "cat": "관계사·접속사", "whyQ": "관계대명사 what이 들어갈 수 있는 정확한 문법적 조건은?", "whyOpts": [{"text": "선행사(명사)를 스스로 품고 있어 '앞 선행사 없음 + 뒷절 명사 자리 1개 비어 있음'이어야 한다.", "correct": true}, {"text": "앞에 선행사가 있고 뒷절이 완벽하게 닫혀 있어야 한다.", "correct": false}, {"text": "의문문 맨 앞에서만 what을 쓸 수 있다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  This illusion distorts (   ) past thinkers actually argued for.", "applyOpts": [{"text": "what", "correct": true}, {"text": "that", "correct": false}], "anchorKo": "산호초에 일어나는 일은 바다 건강을 경고한다.", "tokens": ["What", "happens", "to", "coral", "reefs", "warns", "the", "world."]}, {"id": "s4_6", "title": "카드 #06 · 장소 선행사 뒤 which vs where", "cat": "수능 29번 핵심", "whyQ": "앞에 장소 명사(the spot / the city)가 있어도 where 대신 which를 써야 하는 순간은?", "whyOpts": [{"text": "뒷절의 타동사 목적어나 주어 자리가 비어 있어 명사 역할을 할 관계대명사가 필요할 때다.", "correct": true}, {"text": "장소의 크기가 아주 작을 때는 무조건 which를 써야 할 때다.", "correct": false}, {"text": "뒷절에 부사가 하나도 없을 때는 무조건 which를 써야 할 때다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  They flew straight to the exact spot (   ) the scout described.", "applyOpts": [{"text": "which", "correct": true}, {"text": "where", "correct": false}], "anchorKo": "이곳은 내가 너에게 추천했던 바로 그 카페다.", "tokens": ["This", "is", "the", "café", "which", "I", "recommended", "yesterday."]}, {"id": "s4_7", "title": "카드 #07 · 수식어 거품 제거 & 동명사구 단수 수일치", "cat": "수능 29번 핵심", "whyQ": "'Conserving coastal habitats is essential'에서 habitats가 복수인데도 왜 is를 쓸까요?", "whyOpts": [{"text": "진짜 주어는 habitats가 아니라 '해안 서식지를 보전하는 것(동명사구 전체 = 단수 1개 행위)'이기 때문이다.", "correct": true}, {"text": "habitats는 단수·복수 형태가 같은 불가산 명사이기 때문이다.", "correct": false}, {"text": "뒤에 형용사 essential이 오면 항상 is만 쓸 수 있기 때문이다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  Keeping the volume moderate outdoors (   ) essential.", "applyOpts": [{"text": "remains", "correct": true}, {"text": "remain", "correct": false}], "anchorKo": "해안 서식지를 보전하는 것은 더 이상 선택이 아니다.", "tokens": ["Conserving", "coastal", "habitats", "is", "no", "longer", "optional", "today."]}, {"id": "s4_8", "title": "카드 #08 · 접속사(although) vs 전치사(despite)", "cat": "수능 29번 핵심", "whyQ": "although와 despite는 뜻이 같은데 왜 문장에서 서로 바꿔 쓸 수 없을까요?", "whyOpts": [{"text": "although는 '주어+동사(절)'를 연결하는 접속사이고, despite는 '명사(구)'만 받는 전치사이기 때문이다.", "correct": true}, {"text": "although는 구어체에서만 쓰고 despite는 문어체에서만 쓰기 때문이다.", "correct": false}, {"text": "despite는 부정문에서만 사용할 수 있기 때문이다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  (   ) the heavy storm, the rescue team reached the ridge.", "applyOpts": [{"text": "Despite", "correct": true}, {"text": "Although", "correct": false}], "anchorKo": "비록 제국들이 흥망성쇠했지만 무역로는 살아남았다.", "tokens": ["Although", "empires", "rose", "and", "fell,", "trade", "routes", "survived."]}, {"id": "s4_9", "title": "카드 #09 · 자동사 수동태 불가 (happen / appear / consist of)", "cat": "수능 29번 핵심", "whyQ": "'그 사고는 어젯밤 발생했다'에서 왜 'was happened'가 절대 불가능할까요?", "whyOpts": [{"text": "수동태는 목적어를 주어로 끌어올리는 장치인데, happen 같은 자동사는 애초에 목적어가 없기 때문이다.", "correct": true}, {"text": "happen은 과거분사 형태가 영어 사전에 존재하지 않기 때문이다.", "correct": false}, {"text": "시간 부사 last night 앞에서는 수동태를 쓸 수 없기 때문이다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  The team (   ) five independent researchers.", "applyOpts": [{"text": "consists of", "correct": true}, {"text": "is consisted of", "correct": false}], "anchorKo": "그 사고는 어젯밤 교차로 근처에서 발생했다.", "tokens": ["The", "accident", "happened", "near", "the", "intersection", "last", "night."]}, {"id": "s4_10", "title": "카드 #10 · 대동사 do vs be (앞 동사 신분 일치)", "cat": "수능 29번 핵심", "whyQ": "'Padded fabric absorbs sound as clothing does'에서 is 대신 does를 쓰는 이유는?", "whyOpts": [{"text": "대신 받는 앞 절의 동사가 be동사가 아니라 일반동사 'absorbs'이기 때문이다.", "correct": true}, {"text": "접속사 as 뒤에는 언제나 does만 써야 하는 관용 규칙 때문이다.", "correct": false}, {"text": "주어 clothing이 셀 수 없는 명사이기 때문이다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  Giant kelp absorbs carbon faster than land forests (   ).", "applyOpts": [{"text": "do", "correct": true}, {"text": "are", "correct": false}], "anchorKo": "천 소재는 관객의 옷이 그러하듯 소리를 흡수한다.", "tokens": ["Fabric", "absorbs", "excess", "sound", "just", "as", "clothing", "does."]}, {"id": "s4_11", "title": "카드 #11 · 부정어·Only 문두 도치", "cat": "수능 29번 핵심", "whyQ": "'Only when ~'이나 'Never'가 문장 맨 앞에 오면 왜 주절이 '조동사+주어+동사'로 뒤집힐까요?", "whyOpts": [{"text": "강조된 부정·한정 부사구가 문두를 차지할 때, 영어는 주절의 주어·동사를 의문문 어순으로 도치해 표시하기 때문이다.", "correct": true}, {"text": "문장이 물음표로 끝나는 질문 문장이기 때문이다.", "correct": false}, {"text": "영어에서는 모든 부사절 뒤 주절을 항상 도치시켜야 하기 때문이다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  Rarely (   ) notice how architecture nudges our habits.", "applyOpts": [{"text": "do we", "correct": true}, {"text": "we do", "correct": false}], "anchorKo": "나는 그렇게 생생한 폐허를 결코 본 적이 없다.", "tokens": ["Never", "have", "I", "seen", "such", "a", "vivid", "ruin."]}, {"id": "s4_12", "title": "카드 #12 · 가목적어 it & 진목적어 to-V", "cat": "내신·서술형 핵심", "whyQ": "'Smartphones made it easy to locate definitions'에서 it이 반드시 필요한 이유는?", "whyOpts": [{"text": "진짜 목적어(to locate~)가 길어 뒤로 보냈으므로, 비어 있는 5형식 목적어 자리에 가목적어 it을 꼭 채워야 하기 때문이다.", "correct": true}, {"text": "it은 앞 문장에 나온 스마트폰을 단수로 다시 가리키는 대명사이기 때문이다.", "correct": false}, {"text": "형용사 easy 앞에는 어떤 문장에서든 항상 it을 붙여야 하기 때문이다.", "correct": false}], "applyQ": "빈칸에 알맞은 형태는?  We consider (   ) vital to question our own bias.", "applyOpts": [{"text": "it", "correct": true}, {"text": "that", "correct": false}], "anchorKo": "디지털 도구는 답을 찾는 것을 쉽게 만들었다.", "tokens": ["Digital", "tools", "made", "it", "easy", "to", "find", "answers."]}]};
+
+const STAGE_META = [
+  { id: 's1', order: 'STAGE 01', level: '중등~고1 기초 원리', icon: '🎨', color: '#2563eb', title: '인지 이미지 스튜디오', eng: 'Cognitive Grammar Lens', desc: '딱딱한 용어 대신 화살표·필름·자석·거리 도식과 최소 대립쌍으로 문법의 ‘왜(WHY)’를 눈으로 체화하고 대표 문장을 인출합니다.', tags: ['시각 도식', '최소 대립쌍', '10원리'] },
+  { id: 's2', order: 'STAGE 02', level: '중3~고1 브릿지 귀납', icon: '🔬', color: '#0f766e', title: '문법 역추론 연구소', eng: 'Rule Reverse-Engineer', desc: '공식 주입 없이 합법(O) 3문장 × 위법(X) 3문장을 대조해 숨은 작동 조건을 스스로 발견한 뒤, 3연속 OX 함정 러시로 검증합니다.', tags: ['귀납 발견', 'OX 3연타', '10법칙'] },
+  { id: 's3', order: 'STAGE 03', level: '고1~2 내신·수능 29번', icon: '⚖️', color: '#e11d48', title: '문법 법정: 판결 & 항소심', eng: 'Grammar Courtroom', desc: '정답 형태만 찍으면 기각! ‘합법 형태 + 원리 증거 카드’ 이중 잠금을 통과해야 승소하며, 틀린 사건은 항소심에 자동 누적됩니다.', tags: ['이중 잠금', '찍기 차단', '항소심 복습', '12사건'] },
+  { id: 's4', order: 'STAGE 04', level: '전 범위 완전 암기', icon: '🃏', color: '#7c3aed', title: '3단 진화 암기 덱', eng: 'Why-to-Memory Duel', desc: 'Lv.1 원리 해금(왜?) ➔ Lv.2 실전 적용 ➔ Lv.3 대표 닻 문장 블록 조립까지 3단 진화! 실수하면 Lv.1로 강등되는 간격 반복 덱입니다.', tags: ['3단 진화', '닻 문장 조립', '라이트너 복습', '12카드'] }
+];
+
+let state = loadState();
+let currentView = 'hub';
+let currentIdx = { s1: 0, s2: 0, s3: 0, s4: 0 };
+let session = {};
+let appealOnly = false;
+let deckFilter = 'all';
+let resetArmed = false;
+
+function defaultState() {
+  return {
+    theme: 'light',
+    studentName: '',
+    completed: { s1: [], s2: [], s3: [], s4: [] },
+    deckLevel: {}, // cardId -> 1 | 2 | 3 | 4(master)
+    appeals: [],   // s3 caseIds that were rejected/wrong at least once and not yet cleared in appeal
+    notes: {},     // s1 personal 1-line notes
+    whyScore: 0,
+    memScore: 0
+  };
+}
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return defaultState();
+    const parsed = JSON.parse(raw);
+    const base = defaultState();
+    base.theme = parsed.theme || 'light';
+    base.studentName = parsed.studentName || '';
+    base.completed = Object.assign(base.completed, parsed.completed || {});
+    ['s1','s2','s3','s4'].forEach(k => { if (!Array.isArray(base.completed[k])) base.completed[k] = []; });
+    base.deckLevel = parsed.deckLevel || {};
+    base.appeals = Array.isArray(parsed.appeals) ? parsed.appeals : [];
+    base.notes = parsed.notes || {};
+    return base;
+  } catch (e) {
+    return defaultState();
+  }
+}
+
+function escapeAttr(str) {
+  return String(str || '').split('&').join('&amp;').split('"').join('&quot;').split('<').join('&lt;').split('>').join('&gt;');
+}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+}
+
+function totalMissions() {
+  return ['s1','s2','s3','s4'].reduce((acc, k) => acc + DATA[k].length, 0);
+}
+function totalCompleted() {
+  return ['s1','s2','s3','s4'].reduce((acc, k) => acc + state.completed[k].length, 0);
+}
+
+function recalcScores() {
+  const r = k => (DATA[k].length ? state.completed[k].length / DATA[k].length : 0);
+  state.whyScore = Math.min(100, Math.round(r('s1')*35 + r('s2')*35 + r('s3')*30));
+  state.memScore = Math.min(100, Math.round(r('s1')*15 + r('s2')*15 + r('s3')*25 + r('s4')*45));
+}
+
+function markDone(stageId, itemId) {
+  if (!state.completed[stageId].includes(itemId)) {
+    state.completed[stageId].push(itemId);
+  }
+  recalcScores();
+  saveState();
+}
+
+function applyTheme() {
+  document.documentElement.setAttribute('data-theme', state.theme === 'dark' ? 'dark' : 'light');
+  document.getElementById('themeBtn').textContent = state.theme === 'dark' ? '☀️' : '🌙';
+}
+function toggleTheme() {
+  state.theme = state.theme === 'dark' ? 'light' : 'dark';
+  saveState();
+  applyTheme();
+}
+
+let toastTimer = null;
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
+}
+
+function renderNav() {
+  const nav = document.getElementById('gameNavInner');
+  const hubTab = `<button class="nav-tab ${currentView === 'hub' ? 'active' : ''}" onclick="switchView('hub')">🏠 전체 허브 <span class="nav-count">${totalCompleted()}/${totalMissions()}</span></button>`;
+  const tabs = STAGE_META.map(m => {
+    const cnt = state.completed[m.id].length;
+    return `<button class="nav-tab ${currentView === m.id ? 'active' : ''}" onclick="switchView('${m.id}')">${m.icon} ${m.order.replace('STAGE ','#')} ${m.title} <span class="nav-count">${cnt}/${DATA[m.id].length}</span></button>`;
+  }).join('');
+  nav.innerHTML = hubTab + tabs;
+}
+
+function switchView(view) {
+  currentView = view;
+  renderNav();
+  renderMain();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function selectItem(stageId, idx) {
+  currentIdx[stageId] = idx;
+  renderMain();
+}
+
+function nextItem(stageId) {
+  if (stageId === 's3' && appealOnly) {
+    const remaining = DATA.s3.map((x, i) => ({ id: x.id, i })).filter(x => state.appeals.includes(x.id));
+    if (remaining.length) {
+      currentIdx.s3 = remaining[0].i;
+      renderMain();
+      return;
+    } else {
+      appealOnly = false;
+      showToast('🎉 항소심 대기 사건을 모두 무죄 정리했습니다!');
+      renderMain();
+      return;
+    }
+  }
+  const next = currentIdx[stageId] + 1;
+  if (next < DATA[stageId].length) {
+    currentIdx[stageId] = next;
+    renderMain();
+  } else {
+    const order = ['s1','s2','s3','s4'];
+    const pos = order.indexOf(stageId);
+    if (pos < order.length - 1) {
+      showToast('🎉 이 스테이지 완주! 다음 단계로 진급합니다!');
+      switchView(order[pos + 1]);
+    } else {
+      showToast('🏆 원리+암기 4종 통합팩 44미션 완전 정복!');
+      switchView('hub');
+    }
+  }
+}
+
+function renderMain() {
+  const root = document.getElementById('appRoot');
+  if (currentView === 'hub') root.innerHTML = renderHub();
+  else if (currentView === 's1') root.innerHTML = renderStage1();
+  else if (currentView === 's2') root.innerHTML = renderStage2();
+  else if (currentView === 's3') root.innerHTML = renderStage3();
+  else if (currentView === 's4') root.innerHTML = renderStage4();
+}
+
+/* ==================== HUB VIEW ==================== */
+function renderHub() {
+  const doneAll = totalCompleted();
+  const totAll = totalMissions();
+  const pctAll = totAll ? Math.round((doneAll / totAll) * 100) : 0;
+  const rank = pctAll >= 90 ? 'Lv.5 인지 문법 마스터' : pctAll >= 65 ? 'Lv.4 대법원 어법 판사' : pctAll >= 40 ? 'Lv.3 규칙 역추론가' : pctAll >= 15 ? 'Lv.2 원리 탐험가' : 'Lv.1 문법 입문자';
+
+  const cards = STAGE_META.map(m => {
+    const done = state.completed[m.id].length;
+    const tot = DATA[m.id].length;
+    const pct = tot ? Math.round((done / tot) * 100) : 0;
+    return `
+      <article class="hub-card">
+        <div class="hub-bar" style="background:${m.color}"></div>
+        <div>
+          <div class="hub-head">
+            <span class="order-tag" style="background:${m.color}18;color:${m.color}">${m.order} · ${m.level}</span>
+            <span style="font-size:0.78rem;font-weight:800;color:${done===tot?'var(--emerald)':'var(--text-muted)'}">${done}/${tot} 완료</span>
+          </div>
+          <div class="hub-title-row">
+            <div class="hub-icon" style="background:${m.color}18">${m.icon}</div>
+            <div>
+              <div class="hub-title">${m.title}</div>
+              <div class="hub-sub">${m.eng}</div>
+            </div>
+          </div>
+        </div>
+        <p class="hub-desc">${m.desc}</p>
+        <div class="tag-row">${m.tags.map(t => `<span class="mini-tag">#${t}</span>`).join('')}</div>
+        <div>
+          <div class="bar-track" style="margin-bottom:10px;"><div class="bar-fill" style="width:${pct}%;background:${m.color}"></div></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="switchView('${m.id}')">▶ ${done === 0 ? '시작하기' : (done < tot ? '이어서 훈련' : '다시 복습하기')}</button>
+        </div>
+      </article>
+    `;
+  }).join('');
+
+  return `
+    <section class="hero-stats">
+      <div class="stat-card">
+        <div class="stat-top"><span>🏆 문법 마스터리</span><span>${pctAll}%</span></div>
+        <div class="stat-num" style="font-size:1.15rem;">${rank}</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pctAll}%;background:linear-gradient(90deg,#1e3a5f,#0f766e)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">${doneAll} / ${totAll} 미션 클리어</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>💡 원리 이해도 (WHY)</span><span>${state.whyScore}%</span></div>
+        <div class="stat-num" style="color:var(--accent)">${state.whyScore}pt</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${state.whyScore}%;background:var(--accent)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">인지 이미지 · 귀납 발견 · 법리 판결</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>🧠 암기 정착도 (MEMORY)</span><span>${state.memScore}%</span></div>
+        <div class="stat-num" style="color:var(--violet)">${state.memScore}pt</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${state.memScore}%;background:var(--violet)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">3단 진화 덱 마스터 ${state.completed.s4.length}/12</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>🚨 법정 항소심 레이더</span><span>${state.appeals.length > 0 ? '복습 필요' : '클린'}</span></div>
+        <div class="stat-num" style="color:${state.appeals.length > 0 ? 'var(--rose)' : 'var(--emerald)'}">${state.appeals.length}건</div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">${state.appeals.length > 0 ? '찍기 기각·오답 사건이 대기 중입니다' : '현재 항소심 대기 사건이 없습니다!'}</div>
+        ${state.appeals.length > 0 ? `<button class="btn btn-sm btn-rose" onclick="openAppealCourt()">⚖️ 항소심 바로 열기</button>` : ''}
+      </div>
+    </section>
+
+    <div class="callout teal">
+      <strong>🗺️ 수현T 원리➔암기 연결 로드맵:</strong>
+      <strong>STAGE 01 (인지 이미지)</strong>로 시제·준동사·분사·가정법의 그림을 머리에 심고 ➔
+      <strong>STAGE 02 (역추론 연구소)</strong>에서 O/X 대조로 문법 조건을 직접 발견한 뒤 ➔
+      <strong>STAGE 03 (문법 법정)</strong>에서 고1~2 수능 29번 이중 잠금 판결을 통과하고 ➔
+      <strong>STAGE 04 (3단 진화 암기 덱)</strong>에서 대표 닻 문장까지 조립해 영구 암기하세요!
+    </div>
+
+    <section class="hub-grid">${cards}</section>
+  `;
+}
+
+function openAppealCourt() {
+  appealOnly = true;
+  const firstAppeal = DATA.s3.findIndex(x => state.appeals.includes(x.id));
+  if (firstAppeal >= 0) currentIdx.s3 = firstAppeal;
+  switchView('s3');
+}
+
+function renderStageBar(stageId, label, color) {
+  const list = DATA[stageId];
+  const idx = currentIdx[stageId];
+  const dots = list.map((item, i) => {
+    const isDone = state.completed[stageId].includes(item.id);
+    const isAppeal = stageId === 's3' && state.appeals.includes(item.id);
+    return `<button class="case-dot ${i===idx?'active':''} ${isDone?'done':''} ${isAppeal?'appeal':''}" onclick="selectItem('${stageId}', ${i})">${i+1}</button>`;
+  }).join('');
+  return `
+    <div class="stage-header">
+      <div>
+        <span class="order-tag" style="background:${color}18;color:${color}">${label}</span>
+        <h2 style="font-size:1.12rem;font-weight:900;margin-top:5px;">${list[idx].title}</h2>
+      </div>
+      <div class="stage-dots">${dots}</div>
+    </div>
+  `;
+}
+
+/* ==================== STAGE 1: 인지 이미지 스튜디오 ==================== */
+function getS1Sess(id) {
+  if (!session[id]) session[id] = { focus: 'A', quizPick: null, quizDone: false, anchorPick: null, anchorDone: false };
+  return session[id];
+}
+function s1SetFocus(id, side) {
+  getS1Sess(id).focus = side;
+  renderMain();
+}
+function s1PickQuiz(id, idx) {
+  const s = getS1Sess(id);
+  if (s.quizDone) return;
+  const item = DATA.s1[currentIdx.s1];
+  s.quizPick = idx;
+  if (item.quizOpts[idx].correct) {
+    s.quizDone = true;
+    showToast('🎨 인지 이미지 판별 성공! 이제 대표 닻 문장을 채워 고정하세요!');
+  } else {
+    showToast('🤔 위 두 그림(A vs B)의 화살표·장면 방향을 다시 비교해 보세요!');
+  }
+  renderMain();
+}
+function s1PickAnchor(id, val) {
+  const s = getS1Sess(id);
+  if (s.anchorDone) return;
+  const item = DATA.s1[currentIdx.s1];
+  s.anchorPick = val;
+  if (val === item.anchorAnswer) {
+    s.anchorDone = true;
+    markDone('s1', item.id);
+    showToast('✨ 원리 이해 + 대표 문장 인출 완료!');
+    renderNav();
+  } else {
+    showToast('❌ 문맥이 가리키는 인지 이미지를 다시 확인해 보세요!');
+  }
+  renderMain();
+}
+function s1SaveNote(id) {
+  const el = document.getElementById('noteInput_' + id);
+  if (!el) return;
+  state.notes[id] = el.value.trim();
+  saveState();
+  showToast('📝 나만의 1줄 원리 노트가 리포트에 저장되었습니다!');
+}
+
+function renderStage1() {
+  const item = DATA.s1[currentIdx.s1];
+  const s = getS1Sess(item.id);
+  const savedNote = state.notes[item.id] || '';
+
+  return `
+    <div class="stage-shell">
+      ${renderStageBar('s1', `STAGE 01 · 인지 이미지 스튜디오 · ${item.tag}`, '#2563eb')}
+
+      <div class="section-label">🖼️ STEP 1. 최소 대립쌍(Minimal Pair) 클릭 비교 — 형태가 바뀌면 머릿속 그림이 바뀝니다!</div>
+      <div class="two-col">
+        <div class="lens-card ${s.focus==='A'?'active-a':''}" onclick="s1SetFocus('${item.id}','A')">
+          <div style="font-size:0.8rem;font-weight:900;color:var(--accent);">[A] ${item.pairA.label}</div>
+          <div class="visual-diagram">${item.pairA.visual}</div>
+          <div class="eng-sent">${item.pairA.en}</div>
+          <div style="font-size:0.82rem;color:var(--text-sub);">${item.pairA.ko}</div>
+          <div style="font-size:0.78rem;margin-top:7px;padding-top:7px;border-top:1px dashed var(--border);color:var(--text);"><strong>💡 WHY:</strong> ${item.pairA.core}</div>
+        </div>
+        <div class="lens-card ${s.focus==='B'?'active-b':''}" onclick="s1SetFocus('${item.id}','B')">
+          <div style="font-size:0.8rem;font-weight:900;color:var(--violet);">[B] ${item.pairB.label}</div>
+          <div class="visual-diagram">${item.pairB.visual}</div>
+          <div class="eng-sent">${item.pairB.en}</div>
+          <div style="font-size:0.82rem;color:var(--text-sub);">${item.pairB.ko}</div>
+          <div style="font-size:0.78rem;margin-top:7px;padding-top:7px;border-top:1px dashed var(--border);color:var(--text);"><strong>💡 WHY:</strong> ${item.pairB.core}</div>
+        </div>
+      </div>
+
+      <div class="section-label">🔍 STEP 2. 원리 적용 판별 — ${item.quizQ}</div>
+      <div class="choice-list">
+        ${item.quizOpts.map((o, i) => {
+          let cls = '';
+          if (s.quizDone && o.correct) cls = 'correct';
+          else if (s.quizPick === i && !o.correct) cls = 'wrong';
+          return `
+            <button class="choice-card ${cls}" ${s.quizDone?'disabled':''} onclick="s1PickQuiz('${item.id}',${i})">
+              <div style="font-family:Georgia,serif;font-weight:700;">${o.text}</div>
+              ${(s.quizPick === i || (s.quizDone && o.correct)) ? `<div style="font-size:0.8rem;margin-top:5px;color:${o.correct?'var(--emerald)':'var(--rose)'};">${o.correct?'✅':'❌'} ${o.why}</div>` : ''}
+            </button>
+          `;
+        }).join('')}
+      </div>
+
+      ${s.quizDone ? `
+        <div class="section-label">⚓ STEP 3. 대표 닻(Anchor) 문장 완성 — 이 1문장만 외워 두면 원리가 평생 안 잊힙니다!</div>
+        <div class="court-box" style="border-color:var(--accent);">
+          ${item.anchorBefore}<span class="court-slot">${s.anchorDone ? item.anchorAnswer : '____?____'}</span>${item.anchorAfter}
+          <div style="font-family:sans-serif;font-size:0.82rem;color:var(--text-sub);margin-top:8px;">💬 ${item.anchorKo}</div>
+        </div>
+        ${!s.anchorDone ? `
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+            ${item.anchorChoices.map(ch => `<button class="btn btn-primary" onclick="s1PickAnchor('${item.id}','${ch}')">${ch}</button>`).join('')}
+          </div>
+        ` : `
+          <div class="callout emerald">
+            <strong>✅ STEP 3 완료! 내 말로 1줄 원리 요약 메모 (선택 · 리포트 반영)</strong>
+            <div style="display:flex;gap:8px;margin-top:8px;">
+              <input id="noteInput_${item.id}" class="text-input" value="${escapeAttr(savedNote)}" placeholder="${item.noteHint}" />
+              <button class="btn btn-emerald" onclick="s1SaveNote('${item.id}')">저장</button>
+            </div>
+            <div style="margin-top:10px;"><button class="btn btn-primary" onclick="nextItem('s1')">다음 인지 원리 ▶</button></div>
+          </div>
+        `}
+      ` : ''}
+    </div>
+  `;
+}
+
+/* ==================== STAGE 2: 문법 역추론 연구소 ==================== */
+function getS2Sess(id) {
+  if (!session[id]) session[id] = { rulePick: null, ruleDone: false, rushIdx: 0, rushAnswers: [null, null, null], rushDone: false };
+  return session[id];
+}
+function s2PickRule(id, idx) {
+  const s = getS2Sess(id);
+  if (s.ruleDone) return;
+  const item = DATA.s2[currentIdx.s2];
+  s.rulePick = idx;
+  if (item.rules[idx].correct) {
+    s.ruleDone = true;
+    showToast('🔬 숨은 문법 법칙 귀납 발견 성공! 이제 OX 3연타로 검증하세요!');
+  } else {
+    showToast('⚠️ 위 X 표본들이 왜 망가졌는지 굵은 단어를 다시 비교해 보세요!');
+  }
+  renderMain();
+}
+function s2RushAnswer(id, rIdx, userBool) {
+  const s = getS2Sess(id);
+  if (s.rushAnswers[rIdx] !== null) return;
+  const item = DATA.s2[currentIdx.s2];
+  const isOk = item.rush[rIdx].ans === userBool;
+  if (isOk) {
+    s.rushAnswers[rIdx] = true;
+    if (s.rushAnswers.every(x => x === true)) {
+      s.rushDone = true;
+      markDone('s2', item.id);
+      showToast('🎉 OX 3연타 올클리어! 법칙 체화 완료!');
+      renderNav();
+    } else {
+      showToast('✅ 정확한 판정!');
+    }
+  } else {
+    showToast('❌ 함정에 걸렸습니다! 방금 발견한 법칙을 문장에 다시 대입해 보세요!');
+    s.rushAnswers[rIdx] = 'wrong';
+    renderMain();
+    setTimeout(() => {
+      if (session[id] && session[id].rushAnswers[rIdx] === 'wrong') {
+        session[id].rushAnswers[rIdx] = null;
+        renderMain();
+      }
+    }, 1100);
+    return;
+  }
+  renderMain();
+}
+
+function renderStage2() {
+  const item = DATA.s2[currentIdx.s2];
+  const s = getS2Sess(item.id);
+
+  return `
+    <div class="stage-shell">
+      ${renderStageBar('s2', 'STAGE 02 · 문법 역추론 연구소 (귀납 발견)', '#0f766e')}
+
+      <div class="section-label">🔎 STEP 1. 표본 관찰 — 공식을 외우지 말고 O와 X의 결정적 차이를 스스로 찾으세요!</div>
+      <div class="two-col">
+        <div class="specimen-box good">
+          <div style="font-size:0.8rem;font-weight:900;color:var(--emerald);">✅ 합법 표본 (O) 3개</div>
+          ${item.good.map(g => `<div class="specimen-item">${g}</div>`).join('')}
+        </div>
+        <div class="specimen-box bad">
+          <div style="font-size:0.8rem;font-weight:900;color:var(--rose);">❌ 위법 표본 (X) 3개</div>
+          ${item.bad.map(b => `<div class="specimen-item">${b}</div>`).join('')}
+        </div>
+      </div>
+
+      <div class="section-label">🧪 STEP 2. 숨은 작동 법칙 역추론 — ${item.discoverQ}</div>
+      <div class="choice-list">
+        ${item.rules.map((r, i) => {
+          let cls = '';
+          if (s.ruleDone && r.correct) cls = 'correct';
+          else if (s.rulePick === i && !r.correct) cls = 'wrong';
+          return `<button class="choice-card ${cls}" ${s.ruleDone?'disabled':''} onclick="s2PickRule('${item.id}',${i})">${r.text}</button>`;
+        }).join('')}
+      </div>
+
+      ${s.ruleDone ? `
+        <div class="section-label">⚡ STEP 3. OX 함정 검증 3연타 — 방금 발견한 법칙으로 문장 3개를 판정하세요!</div>
+        ${item.rush.map((q, i) => {
+          const st = s.rushAnswers[i];
+          return `
+            <div class="callout ${st===true?'emerald':(st==='wrong'?'rose':'accent')}" style="margin-bottom:9px;">
+              <div class="eng-sent" style="margin-top:0;"><strong>#${i+1}.</strong> ${q.sent}</div>
+              ${st === true
+                ? `<div style="font-size:0.82rem;font-weight:800;color:var(--emerald);">✅ 통과! ${q.why}</div>`
+                : `<div style="display:flex;gap:8px;margin-top:8px;align-items:center;">
+                    <button class="btn btn-sm btn-emerald" onclick="s2RushAnswer('${item.id}',${i},true)">⭕ 합법 (O)</button>
+                    <button class="btn btn-sm btn-rose" onclick="s2RushAnswer('${item.id}',${i},false)">❌ 위법 (X)</button>
+                    ${st==='wrong' ? '<span style="font-size:0.78rem;font-weight:800;color:var(--rose);">다시 확인해 보세요!</span>' : ''}
+                   </div>`
+              }
+            </div>
+          `;
+        }).join('')}
+      ` : ''}
+
+      ${s.rushDone ? `
+        <div class="callout emerald">
+          <strong>🎉 '${item.title}' 역추론 &amp; 검증 완전 클리어!</strong>
+          <div style="margin-top:9px;"><button class="btn btn-primary" onclick="nextItem('s2')">다음 역추론 연구 ▶</button></div>
+        </div>
+      ` : ''}
+    </div>
+  `;
+}
+
+/* ==================== STAGE 3: 문법 법정 (Dual-Lock + 항소심) ==================== */
+function getS3Sess(id) {
+  if (!session[id]) session[id] = { pickOpt: null, pickReason: null, result: null }; // result: null | 'win' | 'reject_reason' | 'reject_opt'
+  return session[id];
+}
+function s3PickOpt(id, opt) {
+  const s = getS3Sess(id);
+  if (s.result === 'win') return;
+  s.pickOpt = opt;
+  s.result = null;
+  renderMain();
+}
+function s3PickReason(id, rid) {
+  const s = getS3Sess(id);
+  if (s.result === 'win') return;
+  s.pickReason = rid;
+  s.result = null;
+  renderMain();
+}
+function s3SubmitVerdict(id) {
+  const s = getS3Sess(id);
+  if (!s.pickOpt || !s.pickReason) { showToast('잠금 ①(합법 형태)과 잠금 ②(원리 증거)를 모두 선택해야 판결할 수 있습니다!'); return; }
+  const item = DATA.s3[currentIdx.s3];
+  const optOk = s.pickOpt === item.ans;
+  const reasonObj = item.reasons.find(r => r.id === s.pickReason);
+  const reasonOk = !!(reasonObj && reasonObj.correct);
+
+  if (optOk && reasonOk) {
+    s.result = 'win';
+    markDone('s3', item.id);
+    // If cleared in appeal, remove from appeals!
+    if (state.appeals.includes(item.id)) {
+      state.appeals = state.appeals.filter(x => x !== item.id);
+      saveState();
+      showToast('⚖️ 항소심 승소! 오답 대기열에서 완전히 해제되었습니다!');
+    } else {
+      showToast('⚖️ 이중 잠금 판결 승소! 원리와 정답을 모두 잡았습니다!');
+    }
+    renderNav();
+  } else {
+    if (!state.appeals.includes(item.id)) {
+      state.appeals.push(item.id);
+      saveState();
+    }
+    if (optOk && !reasonOk) {
+      s.result = 'reject_reason';
+      showToast('⚠️ 찍기 감지! 형태는 맞았지만 원리 증거가 틀려 판결이 기각되었습니다!');
+    } else {
+      s.result = 'reject_opt';
+      showToast('❌ 판결 기각! 항소심 대기열에 등록되었습니다. 근거를 다시 확인하세요!');
+    }
+  }
+  renderMain();
+}
+function s3ToggleAppeal() {
+  if (!appealOnly && state.appeals.length === 0) {
+    showToast('🎉 현재 항소심 대기 중인 오답 사건이 0건입니다!');
+    return;
+  }
+  appealOnly = !appealOnly;
+  if (appealOnly) {
+    const first = DATA.s3.findIndex(x => state.appeals.includes(x.id));
+    if (first >= 0) currentIdx.s3 = first;
+  }
+  renderMain();
+}
+
+function renderStage3() {
+  const item = DATA.s3[currentIdx.s3];
+  const s = getS3Sess(item.id);
+  const chosenText = s.pickOpt === 'A' ? item.optA : (s.pickOpt === 'B' ? item.optB : `${item.optA} / ${item.optB}`);
+
+  return `
+    <div class="stage-shell">
+      ${renderStageBar('s3', `STAGE 03 · 문법 법정 (${item.tag})`, '#e11d48')}
+
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        <span style="font-size:0.8rem;font-weight:800;color:var(--text-sub);">🔒 이중 잠금 규칙: [합법 형태] + [원리 증거] 2개가 모두 맞아야 승소!</span>
+        <button class="btn btn-sm ${appealOnly?'btn-rose':''}" onclick="s3ToggleAppeal()">
+          🚨 항소심(오답 복습) 모드: ${appealOnly ? 'ON' : 'OFF'} (${state.appeals.length}건)
+        </button>
+      </div>
+
+      <div class="court-box">
+        ${item.sentBefore}<span class="court-slot">${chosenText}</span>${item.sentAfter}
+      </div>
+
+      <div class="section-label">⚖️ 잠금 ① 피고 심문 — 문법적으로 합법적인 형태를 선택하세요</div>
+      <div class="two-col">
+        <button class="choice-card ${s.result==='win'&&item.ans==='A'?'correct':(s.pickOpt==='A'?'selected':'')}" ${s.result==='win'?'disabled':''} onclick="s3PickOpt('${item.id}','A')">
+          <strong>[피고 A]</strong> <span style="font-family:Georgia,serif;font-size:1.02rem;font-weight:800;margin-left:6px;">${item.optA}</span>
+        </button>
+        <button class="choice-card ${s.result==='win'&&item.ans==='B'?'correct':(s.pickOpt==='B'?'selected':'')}" ${s.result==='win'?'disabled':''} onclick="s3PickOpt('${item.id}','B')">
+          <strong>[피고 B]</strong> <span style="font-family:Georgia,serif;font-size:1.02rem;font-weight:800;margin-left:6px;">${item.optB}</span>
+        </button>
+      </div>
+
+      <div class="section-label">📜 잠금 ② 법리 증거 제출 — 왜 그것이 합법인가요? (찍기 원천 차단!)</div>
+      <div class="choice-list">
+        ${item.reasons.map(r => {
+          let cls = '';
+          if (s.result === 'win' && r.correct) cls = 'correct';
+          else if (s.pickReason === r.id) cls = (s.result && s.result !== 'win') ? 'wrong' : 'selected';
+          return `<button class="choice-card ${cls}" ${s.result==='win'?'disabled':''} onclick="s3PickReason('${item.id}','${r.id}')">${r.text}</button>`;
+        }).join('')}
+      </div>
+
+      ${s.result === 'reject_reason' ? `<div class="callout amber"><strong>⚠️ 찍기 감지 · 판결 기각!</strong> 선택한 형태(<code>${chosenText}</code>)는 맞았지만, 제출한 <strong>원리 증거 카드</strong>가 틀렸습니다! 진짜 이유를 골라 다시 선고하세요.</div>` : ''}
+      ${s.result === 'reject_opt' ? `<div class="callout rose"><strong>❌ 판결 기각!</strong> 형태 또는 법리 근거가 어긋났습니다. 이 사건은 <strong>항소심(오답 복습)</strong>에 자동 기록되었습니다. 다시 심리해 보세요!</div>` : ''}
+
+      ${s.result !== 'win'
+        ? `<button class="btn btn-rose" onclick="s3SubmitVerdict('${item.id}')">🔨 최종 판결 선고하기 (이중 잠금 검증)</button>`
+        : `<div class="callout emerald">
+            <strong>⚖️ 승소 확정! [정답: ${item.ans === 'A' ? item.optA : item.optB}]</strong>
+            <p style="margin-top:5px;"><strong>📌 수현T 핵심 판례:</strong> ${item.verdictNote}</p>
+            <div style="margin-top:10px;"><button class="btn btn-primary" onclick="nextItem('s3')">${appealOnly ? '다음 항소심 사건 ▶' : '다음 법정 사건 ▶'}</button></div>
+           </div>`
+      }
+    </div>
+  `;
+}
+
+/* ==================== STAGE 4: 3단 진화 암기 덱 (Leitner + Anchor Assembly) ==================== */
+function getDeckLevel(id) {
+  return state.deckLevel[id] || 1; // 1(WHY) -> 2(APPLY) -> 3(ANCHOR) -> 4(MASTER)
+}
+function getS4Sess(id) {
+  if (!session[id]) {
+    const item = DATA.s4.find(x => x.id === id);
+    const shuffled = item.tokens.map((t, i) => ({ t, i })).sort((a, b) => ((a.t.charCodeAt(0)*7 + a.i*13) % 19) - ((b.t.charCodeAt(0)*7 + b.i*13) % 19));
+    // Ensure shuffled differs from original
+    if (shuffled.every((x, idx) => x.i === idx) && shuffled.length > 1) {
+      const tmp = shuffled[0]; shuffled[0] = shuffled[1]; shuffled[1] = tmp;
+    }
+    session[id] = { placed: [], pool: shuffled, wrongMsg: '' };
+  }
+  return session[id];
+}
+function s4ResetTokens(id) {
+  delete session[id];
+  renderMain();
+}
+function s4AnswerLv1(id, optIdx) {
+  const item = DATA.s4[currentIdx.s4];
+  const s = getS4Sess(id);
+  if (item.whyOpts[optIdx].correct) {
+    state.deckLevel[id] = 2;
+    s.wrongMsg = '';
+    saveState();
+    showToast('🔓 Lv.1 원리 해금 완료! Lv.2 실전 적용으로 진화!');
+  } else {
+    s.wrongMsg = '❌ 원리가 맞지 않습니다. 왜 그 형태가 쓰이는지 핵심 그림을 다시 떠올려 보세요!';
+  }
+  renderMain();
+}
+function s4AnswerLv2(id, optIdx) {
+  const item = DATA.s4[currentIdx.s4];
+  const s = getS4Sess(id);
+  if (item.applyOpts[optIdx].correct) {
+    state.deckLevel[id] = 3;
+    s.wrongMsg = '';
+    saveState();
+    showToast('⚡ Lv.2 실전 적용 통과! 최종 Lv.3 대표 닻 문장을 조립하세요!');
+  } else {
+    state.deckLevel[id] = 1; // Leitner demotion!
+    s.wrongMsg = '🔄 라이트너 강등! 실전에서 흔들렸으므로 Lv.1 원리부터 다시 확인합니다!';
+    saveState();
+    showToast('🔄 Lv.1(원리)로 복귀했습니다! 원리를 단단히 잡고 다시 올라오세요.');
+  }
+  renderMain();
+}
+function s4ClickPool(id, origIdx) {
+  const s = getS4Sess(id);
+  if (s.placed.includes(origIdx)) return;
+  s.placed.push(origIdx);
+  s.wrongMsg = '';
+  renderMain();
+}
+function s4ClickPlaced(id, origIdx) {
+  const s = getS4Sess(id);
+  s.placed = s.placed.filter(x => x !== origIdx);
+  s.wrongMsg = '';
+  renderMain();
+}
+function s4CheckAnchor(id) {
+  const item = DATA.s4[currentIdx.s4];
+  const s = getS4Sess(id);
+  if (s.placed.length !== item.tokens.length) { showToast('모든 단어 블록을 순서대로 올려 주세요!'); return; }
+  const built = s.placed.map(i => item.tokens[i]).join(' ');
+  const target = item.tokens.join(' ');
+  if (built === target) {
+    state.deckLevel[id] = 4;
+    markDone('s4', id);
+    s.wrongMsg = '';
+    showToast('👑 3단 진화 완료! 이 문법 카드를 완전 마스터했습니다!');
+    renderNav();
+  } else {
+    state.deckLevel[id] = 1; // Leitner demotion!
+    delete session[id];
+    const ns = getS4Sess(id);
+    ns.wrongMsg = `🔄 어순 불일치! 라이트너 규칙에 따라 Lv.1(원리)로 강등되었습니다. (내가 만든 문장: "${built}")`;
+    saveState();
+    showToast('🔄 어순 오류! Lv.1 원리부터 다시 진화시켜 보세요!');
+  }
+  renderMain();
+}
+function s4PracticeAgain(id) {
+  state.deckLevel[id] = 1;
+  delete session[id];
+  saveState();
+  renderMain();
+}
+
+function renderStage4() {
+  const item = DATA.s4[currentIdx.s4];
+  const lv = getDeckLevel(item.id);
+  const s = getS4Sess(item.id);
+
+  let bodyHtml = '';
+  if (lv === 1) {
+    bodyHtml = `
+      <div class="section-label">💡 Lv.1 원리 해금 (WHY) — ${item.whyQ}</div>
+      <div class="choice-list">
+        ${item.whyOpts.map((o, i) => `<button class="choice-card" onclick="s4AnswerLv1('${item.id}',${i})">${o.text}</button>`).join('')}
+      </div>
+    `;
+  } else if (lv === 2) {
+    bodyHtml = `
+      <div class="section-label">⚡ Lv.2 실전 적용 (APPLY) — 틀리면 Lv.1 원리로 강등됩니다!</div>
+      <div class="court-box" style="border-color:var(--violet);">${item.applyQ}</div>
+      <div class="two-col">
+        ${item.applyOpts.map((o, i) => `<button class="choice-card" style="text-align:center;font-family:Georgia,serif;font-size:1.05rem;font-weight:800;" onclick="s4AnswerLv2('${item.id}',${i})">${o.text}</button>`).join('')}
+      </div>
+    `;
+  } else if (lv === 3) {
+    const placedChips = s.placed.map(origI => `<button class="word-chip placed" onclick="s4ClickPlaced('${item.id}',${origI})">${item.tokens[origI]}</button>`).join('');
+    const poolChips = s.pool.filter(p => !s.placed.includes(p.i)).map(p => `<button class="word-chip" onclick="s4ClickPool('${item.id}',${p.i})">${p.t}</button>`).join('');
+    bodyHtml = `
+      <div class="section-label">⚓ Lv.3 최종 진화: 대표 닻(Anchor) 문장 백지 조립 — 이 한 문장으로 원리를 영구 고정!</div>
+      <div class="callout violet"><strong>🇰🇷 목표 의미:</strong> ${item.anchorKo}</div>
+      <div class="token-zone">${placedChips || '<span style="font-size:0.82rem;color:var(--text-muted);">아래 단어 블록을 순서대로 클릭해 문장을 완성하세요 (클릭 시 취소)</span>'}</div>
+      <div class="token-pool">${poolChips}</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-violet" onclick="s4CheckAnchor('${item.id}')">👑 최종 조립 검사 &amp; 마스터 진화!</button>
+        <button class="btn btn-sm" onclick="s4ResetTokens('${item.id}')">↩️ 블록 초기화</button>
+      </div>
+    `;
+  } else {
+    bodyHtml = `
+      <div class="callout emerald">
+        <div style="font-size:1.02rem;font-weight:900;margin-bottom:6px;">👑 MASTER 등급 달성!</div>
+        <div class="eng-sent" style="font-weight:800;">"${item.tokens.join(' ')}"</div>
+        <div style="font-size:0.84rem;color:var(--text-sub);margin-top:4px;">${item.anchorKo}</div>
+        <div style="font-size:0.82rem;margin-top:6px;"><strong>💡 핵심 원리:</strong> ${item.whyOpts.find(x => x.correct).text}</div>
+        <div style="display:flex;gap:8px;margin-top:11px;flex-wrap:wrap;">
+          <button class="btn btn-sm" onclick="s4PracticeAgain('${item.id}')">🔄 Lv.1부터 재훈련</button>
+          <button class="btn btn-primary" onclick="nextItem('s4')">다음 암기 카드 ▶</button>
+        </div>
+      </div>
+    `;
+  }
+
+  return `
+    <div class="stage-shell">
+      ${renderStageBar('s4', `STAGE 04 · 3단 진화 암기 덱 (${item.cat})`, '#7c3aed')}
+
+      <div class="lv-pills">
+        <span class="lv-pill ${lv===1?'cur':(lv>1?'pass':'')}">${lv>1?'✅':'1️⃣'} Lv.1 원리 해금</span>
+        <span class="lv-pill ${lv===2?'cur':(lv>2?'pass':'')}">${lv>2?'✅':'2️⃣'} Lv.2 실전 적용</span>
+        <span class="lv-pill ${lv===3?'cur':(lv>3?'pass':'')}">${lv>3?'✅':'3️⃣'} Lv.3 닻 문장 조립</span>
+        <span class="lv-pill ${lv===4?'pass':''}">👑 MASTER</span>
+      </div>
+
+      ${s.wrongMsg ? `<div class="callout rose">${s.wrongMsg}</div>` : ''}
+      ${bodyHtml}
+    </div>
+  `;
+}
+
+/* ==================== 리포트 모달 ==================== */
+function openReportModal() {
+  resetArmed = false;
+  document.getElementById('resetBtn').textContent = '🗑️ 진행도 초기화';
+  document.getElementById('studentNameInput').value = state.studentName || '';
+  buildReport();
+  document.getElementById('reportModal').classList.add('open');
+}
+function closeReportModal() {
+  document.getElementById('reportModal').classList.remove('open');
+}
+function updateStudentName() {
+  state.studentName = document.getElementById('studentNameInput').value;
+  saveState();
+  buildReport();
+}
+function buildReport() {
+  const d = new Date();
+  const today = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  const name = (state.studentName || '').trim() || '(이름/반 미입력)';
+  const stageLines = STAGE_META.map(m => `• ${m.order} ${m.title}: ${state.completed[m.id].length}/${DATA[m.id].length} 완료`);
+  const myNotes = Object.entries(state.notes || {}).filter(([k, v]) => v);
+  const noteLines = myNotes.length
+    ? ['[내 말로 정리한 1줄 문법 원리]', ...myNotes.map(([k, v]) => `  - ${v}`)]
+    : [];
+  const text = [
+    '[얼룩말영어학원 ZEBRA GRAMMAR WHY-LAB 리포트]',
+    `📅 날짜: ${today} | 👤 학생: ${name}`,
+    `🏆 종합 클리어: ${totalCompleted()}/${totalMissions()}미션`,
+    `💡 원리 이해도(WHY): ${state.whyScore}pt | 🧠 암기 정착도(MEMORY): ${state.memScore}pt`,
+    `🚨 미해결 항소심(오답 법정): ${state.appeals.length}건`,
+    '--------------------------------',
+    ...stageLines,
+    ...(noteLines.length ? ['--------------------------------', ...noteLines] : []),
+    '--------------------------------',
+    '수현T 확인 부탁드립니다 ^^'
+  ].join('\n');
+  document.getElementById('reportText').value = text;
+}
+function copyReport() {
+  const ta = document.getElementById('reportText');
+  ta.select();
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(ta.value).then(() => showToast('📋 리포트가 복사되었습니다!'));
+  } else {
+    document.execCommand('copy');
+    showToast('📋 리포트가 복사되었습니다!');
+  }
+}
+function safeReset() {
+  const btn = document.getElementById('resetBtn');
+  if (!resetArmed) {
+    resetArmed = true;
+    btn.textContent = '⚠️ 한 번 더 클릭하면 초기화';
+    return;
+  }
+  const keepTheme = state.theme;
+  state = defaultState();
+  state.theme = keepTheme;
+  session = {};
+  appealOnly = false;
+  currentIdx = { s1: 0, s2: 0, s3: 0, s4: 0 };
+  saveState();
+  closeReportModal();
+  renderNav();
+  renderMain();
+  showToast('🗑️ 모든 문법 진행도를 초기화했습니다.');
+}
+
+document.getElementById('reportModal').addEventListener('click', e => {
+  if (e.target.id === 'reportModal') closeReportModal();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeReportModal();
+});
+
+recalcScores();
+applyTheme();
+renderNav();
+renderMain();
+</script>
+</body>
+</html>
